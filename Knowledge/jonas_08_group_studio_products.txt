@@ -1,0 +1,194 @@
+================================================================================
+JONAS PHOTO — KNOWLEDGE BASE
+Dokumen: 08 — Produk Photo Studio Kategori Group
+Versi: 1.0
+Catatan: Dokumen ini berisi data produk murni. Harga yang tercantum adalah harga
+normal (bukan harga promo). Jika ada perubahan produk, update hanya dokumen ini.
+================================================================================
+
+--------------------------------------------------------------------------------
+TENTANG KATEGORI GROUP
+--------------------------------------------------------------------------------
+Kategori Group adalah layanan photo studio Jonas untuk kelompok besar — kelas,
+angkatan, organisasi, atau komunitas yang hadir dengan 21 orang atau lebih.
+
+Sub-kategori Group (berdasarkan segmen, produk identik):
+- Sekolah    : SD hingga SMA/SMK/MA
+- Universitas: angkatan atau kelas di lingkungan kampus
+- Komunitas  : komunitas besar di luar lingkungan sekolah/kampus
+
+Ketiga sub-kategori memiliki produk yang sama persis. Sub-kategori hanya
+mencerminkan segmen target, bukan perbedaan produk.
+
+KETENTUAN KAPASITAS:
+- Minimum : 21 orang
+- Maksimum : Tidak ada batas (unlimited)
+- Jika kurang dari 21 orang, konsumen diarahkan ke kategori Team
+
+SISTEM HARGA:
+Harga Group dihitung per orang (bukan paket tetap).
+Total biaya = harga per orang × jumlah orang.
+Setiap anggota mendapatkan hasil yang identik — misalnya paket "21 Cetak 8RP"
+berarti masing-masing anggota mendapatkan 1 lembar cetak 8RP.
+
+ADD-ON YANG TERSEDIA:
+- Tambah orang : harga per orang yang sama berlaku untuk tambahan, tanpa batas
+- TIDAK ADA add-on pose, durasi, atau ganti kostum untuk kategori Group
+
+FITUR OPSIONAL (BERLAKU UNTUK SEMUA PAKET GROUP):
+
+A. WARNA BLOK (untuk paket yang mengandung "Blok")
+   Paket dengan output "+ Blok" dapat memilih warna blok:
+   - Hitam (Black)
+   - Putih (White)
+
+PERBEDAAN GROUP VS TEAM:
+- Group tidak memiliki versi Mix (karena jumlah orang yang besar)
+- Group tidak memiliki lini Retro
+- Kapasitas Group tidak terbatas (Team maksimum 20 orang)
+- Output per orang di Group: file bersama (5 file untuk seluruh grup),
+  bukan 1 file per orang seperti di Team
+
+================================================================================
+DAFTAR PRODUK PAKET GROUP
+================================================================================
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Group 8RP
+--------------------------------------------------------------------------------
+Harga          : Rp 20.000 / orang
+Kapasitas      : 21 orang ke atas (unlimited)
+Jumlah Pose    : 1 pose (1 posisi dengan beberapa ekspresi berbeda)
+Durasi Sesi    : 15 menit
+Output         : 21 Cetak 8RP + 5 File via Jonas Cloud
+
+Isi Paket:
+- 21 Cetak 8RP (masing-masing anggota mendapat 1 lembar)
+- 5 File via Jonas Cloud (dibagikan untuk seluruh grup)
+
+Keterangan:
+Entry-level Group. 1 pose, tanpa UV Coating dan tanpa Blok.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Group 8RP + UV Coated
+--------------------------------------------------------------------------------
+Harga          : Rp 25.000 / orang
+Kapasitas      : 21 orang ke atas (unlimited)
+Jumlah Pose    : 1 pose
+Durasi Sesi    : 15 menit
+Output         : 21 Cetak 8RP + UV Coated + 5 File via Jonas Cloud
+
+Isi Paket:
+- 21 Cetak 8RP (dengan UV Coating — hasil lebih tahan lama dan premium)
+- 5 File via Jonas Cloud (dibagikan untuk seluruh grup)
+
+Keterangan:
+Sama dengan Group 8RP, ditambah UV Coating untuk perlindungan hasil cetak.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Group 8RP + Blok
+--------------------------------------------------------------------------------
+Harga          : Rp 50.000 / orang
+Kapasitas      : 21 orang ke atas (unlimited)
+Jumlah Pose    : 1 pose
+Durasi Sesi    : 15 menit
+Output         : 21 Cetak 8RP + UV Coated + Blok (Hitam atau Putih) + 5 File
+
+Isi Paket:
+- 21 Cetak 8RP + UV Coated + Blok (pilihan warna: Hitam atau Putih)
+- 5 File via Jonas Cloud (dibagikan untuk seluruh grup)
+
+Keterangan:
+Hasil cetak dilengkapi Blok — bingkai/tatakan simpel yang memperindah tampilan.
+Pilihan warna Blok: Hitam atau Putih.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Group 12RP + UV Coated
+--------------------------------------------------------------------------------
+Harga          : Rp 50.000 / orang
+Kapasitas      : 21 orang ke atas (unlimited)
+Jumlah Pose    : 1 pose
+Durasi Sesi    : 15 menit
+Output         : 21 Cetak 12RP + UV Coated + 5 File via Jonas Cloud
+
+Isi Paket:
+- 21 Cetak 12RP (dengan UV Coating)
+- 5 File via Jonas Cloud (dibagikan untuk seluruh grup)
+
+Keterangan:
+Ukuran cetak lebih besar (12RP = 30x45 cm). Tanpa Blok.
+Catatan: Harga normal Rp 62.000/orang, saat ini tersedia dengan harga Rp 50.000.
+Paket Group 12RP tanpa UV Coated tidak tersedia — konsumen langsung disarankan
+memilih paket ini karena sudah mendapat harga yang lebih baik.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Group 12RP + Blok
+--------------------------------------------------------------------------------
+Harga          : Rp 75.000 / orang
+Kapasitas      : 21 orang ke atas (unlimited)
+Jumlah Pose    : 1 pose
+Durasi Sesi    : 15 menit
+Output         : 21 Cetak 12RP + UV Coated + Blok (Hitam atau Putih) + 5 File
+
+Isi Paket:
+- 21 Cetak 12RP + UV Coated + Blok (pilihan warna: Hitam atau Putih)
+- 5 File via Jonas Cloud (dibagikan untuk seluruh grup)
+
+Keterangan:
+Ukuran cetak lebih besar dengan Blok. Pilihan warna Blok: Hitam atau Putih.
+
+================================================================================
+PANDUAN CEPAT PERBANDINGAN PAKET GROUP
+================================================================================
+
+Paket                       | Harga/Orang | Pose | Ukuran | Finishing
+----------------------------|-------------|------|--------|---------------------------
+Group 8RP                   | Rp 20.000   | 1    | 8RP    | Polos
+Group 8RP + UV Coated       | Rp 25.000   | 1    | 8RP    | UV Coating
+Group 8RP + Blok            | Rp 50.000   | 1    | 8RP    | UV + Blok (Hitam/Putih)
+Group 12RP + UV Coated      | Rp 50.000   | 1    | 12RP   | UV Coating
+Group 12RP + Blok           | Rp 75.000   | 1    | 12RP   | UV + Blok (Hitam/Putih)
+
+================================================================================
+CATATAN PENTING UNTUK AI AGENT
+================================================================================
+1. HARGA PER ORANG — Total biaya = harga/orang × jumlah orang. Jika 30 orang
+   memilih paket Rp 25.000/orang, total = Rp 750.000.
+
+2. KAPASITAS: minimum 21 orang, tidak ada batas maksimum. Jika kurang dari
+   21 orang, arahkan ke kategori Team.
+
+3. PAKET INI BUKAN UNTUK KELUARGA. Group dirancang untuk pelajar, mahasiswa,
+   teman kelas, angkatan, dan komunitas besar — bukan untuk sesi foto keluarga.
+   Untuk foto keluarga, arahkan ke kategori Family.
+
+4. "Pose" di Group = posisi/komposisi foto, bukan jumlah jepretan. 1 pose = 1
+   komposisi dengan beberapa ekspresi aktual.
+
+5. FILE GROUP BERBEDA DENGAN TEAM: Di Group, 5 file dibagikan untuk seluruh
+   grup (bukan 1 file per orang). Ini karena ukuran grup yang besar.
+
+6. WARNA BLOK — hanya tersedia Hitam dan Putih. Tidak ada pilihan warna lain.
+   Dipilih saat pemesanan untuk semua paket yang mengandung kata "Blok".
+
+7. TIDAK ADA versi Mix di Group. Jika konsumen menginginkan layout kolase
+   multi-pose, arahkan ke kategori Team (dengan catatan kapasitas max 20 orang).
+
+8. TIDAK ADA lini Retro di Group.
+
+9. TIDAK ADA add-on pose, durasi, atau ganti kostum. Satu-satunya add-on
+   adalah tambah orang (dengan harga per orang yang sama, tanpa batas).
+
+10. PAKET 12RP TANPA UV tidak tersedia. Jika konsumen menanyakan paket 12RP
+    polos, langsung sarankan paket 12RP + UV Coated (Rp 50.000) karena
+    sudah lebih murah dari harga normal (Rp 62.000).
+
+11. Harga dalam dokumen ini adalah harga NORMAL, kecuali paket 12RP + UV Coated
+    yang tercatat dengan harga saat ini (Rp 50.000, turun dari Rp 62.000).
+
+12. Untuk konteks bisnis dan panduan rekomendasi,
+    lihat: jonas_03_business_context.txt
+
+================================================================================
+AKHIR DOKUMEN 08 — GROUP STUDIO PRODUCTS
+================================================================================

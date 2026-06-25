@@ -1,0 +1,149 @@
+================================================================================
+JONAS PHOTO — KNOWLEDGE BASE
+Dokumen: 06 — Produk Photo Studio Kategori Prewedding
+Versi: 1.1 (Update: hapus Prewedding White B dan Decor B — tidak aktif)
+Catatan: Dokumen ini berisi data produk murni. Harga yang tercantum adalah harga
+normal (bukan harga promo). Jika ada perubahan produk, update hanya dokumen ini.
+================================================================================
+
+--------------------------------------------------------------------------------
+TENTANG KATEGORI PREWEDDING
+--------------------------------------------------------------------------------
+Kategori Prewedding adalah layanan photo studio Jonas yang dirancang untuk pasangan
+yang ingin mengabadikan momen menjelang pernikahan. Sesi foto prewedding di Jonas
+dilakukan di dalam studio dengan berbagai konsep dan gaya.
+
+Semua kostum/pakaian yang digunakan dalam sesi foto adalah milik konsumen.
+Jonas Photo tidak menyediakan layanan sewa kostum.
+
+Kapasitas dasar semua paket Prewedding adalah 2 orang (pasangan). Penambahan
+orang dapat dilakukan via add-on jika paket mengizinkan.
+
+Paket yang tersedia dalam kategori Prewedding:
+1. Prewedding Decor A
+2. Prewedding Decor C
+3. Prewedding Decor D
+
+================================================================================
+PAKET PREWEDDING DECOR
+================================================================================
+Karakteristik: Gaya kasual dan bersih. Menggunakan frame Minimalis bezel-less.
+Output berupa kumpulan frame yang bisa ditata sebagai dekorasi dinding atau
+kenangan pasangan.
+
+Catatan: Harga yang tercantum adalah harga normal.
+- Prewedding Decor A dan C: dapat menambah pose dan ganti kostum via add-on.
+- Prewedding Decor D: hanya dapat menambah orang dan pose — ganti kostum
+  tidak tersedia.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Prewedding Decor A
+--------------------------------------------------------------------------------
+Harga          : Rp 1.750.000
+Kapasitas      : 2 orang (dapat ditambah, lihat bagian Konfigurasi Add-On)
+Jumlah Pose    : 10 pose
+Ganti Kostum   : 0 (tidak include, dapat ditambah via add-on)
+Durasi Sesi    : 45 menit
+Frame          : Minimalis (bezel-less)
+
+Isi Paket (What's Included):
+- 10 Cetak 8RP + UV Coated + Frame Minimalis
+- 8 Cetak 4R + UV Coated + Frame Minimalis
+- 2 Cetak 4R + UV Coated + Frame Double
+- 10 Edited File via Jonas Cloud
+
+Keterangan:
+Paket terbesar Prewedding Decor — total 20 frame untuk dekorasi dinding. 10 pose
+(10 gaya berbeda), 2 orang, 45 menit. Dapat menambah pose dan ganti kostum via
+add-on.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Prewedding Decor C
+--------------------------------------------------------------------------------
+Harga          : Rp 750.000
+Kapasitas      : 2 orang (dapat ditambah, lihat bagian Konfigurasi Add-On)
+Jumlah Pose    : 5 pose
+Ganti Kostum   : 0 (tidak include, dapat ditambah via add-on)
+Durasi Sesi    : 30 menit
+Frame          : Minimalis (bezel-less)
+
+Isi Paket (What's Included):
+- 5 Cetak 8RP + UV Coated + Frame Minimalis
+- 2 Frame 4R
+- 5 Cetak 4R + UV Coated
+- 5 Edited File via Jonas Cloud
+
+Keterangan:
+Paket menengah Prewedding Decor — 5 frame besar. 5 pose, 2 orang, 30 menit.
+Dapat menambah orang, pose, dan ganti kostum via add-on.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Prewedding Decor D
+--------------------------------------------------------------------------------
+Harga          : Rp 450.000
+Kapasitas      : 2 orang (dapat ditambah, lihat bagian Konfigurasi Add-On)
+Jumlah Pose    : 3 pose
+Ganti Kostum   : 0 (tidak include; ganti kostum tidak tersedia untuk paket ini)
+Durasi Sesi    : 20 menit
+Frame          : Minimalis White (bezel-less)
+
+Isi Paket (What's Included):
+- 2 Cetak 8RP + UV Coated + Frame Minimalis White
+- 2 Frame 4R
+- 3 Cetak 4R + UV Coated
+- 3 Edited File via Jonas Cloud
+
+Keterangan:
+Entry-level Prewedding Decor — 2 frame besar. 3 pose, 2 orang (pasangan), 20 menit.
+Dapat menambah orang dan pose. Ganti kostum tidak tersedia untuk paket ini.
+
+--------------------------------------------------------------------------------
+KONFIGURASI ADD-ON — BERLAKU UNTUK PREWEDDING DECOR A DAN C
+--------------------------------------------------------------------------------
+Item            | Harga Satuan
+----------------|-----------------------------------
+Tambah Orang    | Rp 25.000 per orang
+Tambah Pose     | Rp 75.000 per pose
+Tambah Durasi   | Rp 500.000 per sesi tambahan
+Tambah Ganti    | - 1–5 orang dalam 1x ganti: Rp 100.000
+Kostum          | - Lebih dari 5 orang: Rp 100.000 + Rp 20.000/orang
+
+Catatan: Paket Prewedding Decor D hanya dapat menambah orang dan pose.
+Ganti kostum tidak tersedia untuk paket Prewedding Decor D.
+
+================================================================================
+PANDUAN CEPAT PERBANDINGAN PAKET PREWEDDING
+================================================================================
+
+Paket                | Harga Normal  | Pose | Orang | Durasi | Frame
+---------------------|---------------|------|-------|--------|----------------------
+Prewedding Decor A   | Rp 1.750.000  | 10   | 2     | 45 mnt | Minimalis (20 frame)
+Prewedding Decor C   | Rp 750.000    | 5    | 2     | 30 mnt | Minimalis (5 frame)
+Prewedding Decor D   | Rp 450.000    | 3    | 2     | 20 mnt | Minimalis White (2 frame)
+
+================================================================================
+CATATAN PENTING UNTUK AI AGENT
+================================================================================
+1. Semua paket Prewedding dirancang untuk 2 orang (pasangan) sebagai kapasitas
+   dasar. Jika konsumen bertanya apakah bisa lebih dari 2 orang, jawabannya
+   bisa — dengan add-on tambah orang (Rp 25.000/orang), kecuali Decor D yang
+   hanya bisa tambah orang dan pose tanpa ganti kostum.
+
+2. "Pose" = gaya/komposisi foto, BUKAN jumlah jepretan. Klik aktual lebih banyak.
+
+3. Kostum adalah milik konsumen. Jonas tidak menyewakan kostum.
+
+4. Harga dalam dokumen ini adalah harga NORMAL, bukan harga promo.
+
+5. Minimum harga untuk reservasi kategori Prewedding: Rp 950.000.
+   - Prewedding Decor A (Rp 1.750.000): BISA direservasi via website.
+   - Prewedding Decor C (Rp 750.000): hanya via go show.
+   - Prewedding Decor D (Rp 450.000): hanya via go show.
+   Untuk aturan reservasi lengkap, lihat: jonas_02_policies.txt
+
+6. Untuk konteks bisnis dan panduan rekomendasi,
+   lihat: jonas_03_business_context.txt
+
+================================================================================
+AKHIR DOKUMEN 06 — PREWEDDING STUDIO PRODUCTS
+================================================================================

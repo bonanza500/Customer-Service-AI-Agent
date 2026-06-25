@@ -1,0 +1,646 @@
+================================================================================
+JONAS PHOTO — KNOWLEDGE BASE
+Dokumen: 01 — Produk Photo Studio Kategori Family
+Versi: 1.1 (Update: tambah info pilihan warna frame pada Minimalis A/B/C/Twin)
+Catatan: Dokumen ini berisi data produk murni. Harga yang tercantum adalah harga
+normal (bukan harga promo). Jika ada perubahan produk, update hanya dokumen ini.
+================================================================================
+
+--------------------------------------------------------------------------------
+TENTANG KATEGORI FAMILY
+--------------------------------------------------------------------------------
+Kategori Family adalah layanan photo studio Jonas yang dirancang untuk mengabadikan
+momen bersama anggota keluarga. Meskipun namanya "Family", produk dalam kategori
+ini juga dapat menjadi solusi optimal untuk kebutuhan lain seperti foto resmi
+direksi, komisaris, atau manajemen perusahaan yang menginginkan hasil foto berkualitas
+tinggi dan berkesan. Untuk konteks penggunaan dan panduan rekomendasi produk,
+lihat dokumen: jonas_03_business_context.txt
+
+Semua kostum/pakaian yang digunakan dalam sesi foto adalah milik konsumen.
+Jonas Photo tidak menyediakan layanan sewa kostum.
+
+Sub-tipe yang tersedia dalam kategori Family:
+1. Platinum
+2. Classic
+3. Minimalis
+4. Vintage (Coffee Color)
+5. Home Decor
+
+================================================================================
+SUB-TIPE: PLATINUM
+================================================================================
+Karakteristik: Priority access, sesi foto yang lengkap dan nyaman, tersedia
+pilihan frame Modern Gold, Minimalis White, dan Minimalis Black. Paket Platinum
+adalah paket paling premium dalam kategori Family.
+
+Platinum dibagi menjadi 2 seri berdasarkan kapasitas dan durasi:
+- Seri A: kapasitas lebih besar, durasi lebih panjang, isi produk lebih lengkap
+- Seri B: kapasitas standar, durasi lebih singkat, harga lebih terjangkau
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Platinum Gold A
+--------------------------------------------------------------------------------
+Harga          : Rp 5.500.000
+Kapasitas      : 20 orang (dapat ditambah, lihat bagian Konfigurasi Add-On)
+Jumlah Pose    : 30 pose
+Ganti Kostum   : 2 kali ganti (total 3 kostum tersedia dalam paket)
+Durasi Sesi    : 120 menit
+Frame Utama    : Modern Gold
+
+Isi Paket (What's Included):
+- 1 Kanvas 24RP + Frame Modern Gold
+- 1 Exclusive Album 8RP (12 Halaman)
+- 4 Cetak 8RP + UV Coated + Frame
+- 2 Frame 4R
+- 30 Cetak 4R + UV Coated
+- 30 Edited File via Jonas Cloud
+
+Keterangan:
+Sesi photo berlimpah dengan 30 pose (catatan: pose berarti 30 gaya/komposisi
+berbeda, bukan 30 klik kamera — jumlah klik aktual jauh lebih banyak).
+Termasuk untuk 20 orang dan durasi 120 menit. Jika datang lebih dari 20 orang,
+dapat menambah jumlah orang, jumlah pose, maupun jumlah ganti kostum via add-on.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Platinum Gold B
+--------------------------------------------------------------------------------
+Harga          : Rp 3.500.000
+Kapasitas      : 15 orang (dapat ditambah, lihat bagian Konfigurasi Add-On)
+Jumlah Pose    : 20 pose
+Ganti Kostum   : 1 kali ganti (total 2 kostum tersedia dalam paket)
+Durasi Sesi    : 90 menit
+Frame Utama    : Modern Gold
+
+Isi Paket (What's Included):
+- 1 Kanvas 20RP + Frame Modern Gold
+- 4 Cetak 8RP + UV Coated + Frame
+- 2 Frame 4R
+- 20 Cetak 4R + UV Coated
+- 20 Edited File via Jonas Cloud
+
+Keterangan:
+Sesi photo dengan 20 pose (20 gaya/komposisi berbeda, klik aktual lebih banyak).
+Termasuk untuk 15 orang dan durasi 90 menit. Jika datang lebih dari 15 orang,
+dapat menambah jumlah orang, jumlah pose, maupun jumlah ganti kostum via add-on.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Platinum White A
+--------------------------------------------------------------------------------
+Harga          : Rp 5.500.000
+Kapasitas      : 20 orang (dapat ditambah, lihat bagian Konfigurasi Add-On)
+Jumlah Pose    : 30 pose
+Ganti Kostum   : 2 kali ganti (total 3 kostum tersedia dalam paket)
+Durasi Sesi    : 120 menit
+Frame Utama    : Minimalis White
+
+Isi Paket (What's Included):
+- 1 Kanvas 24RP + Frame Minimalis White
+- 1 Exclusive Album 8RP (12 Halaman)
+- 4 Cetak 8RP + UV Coated + Frame
+- 2 Frame 4R
+- 30 Cetak 4R + UV Coated
+- 30 Edited File via Jonas Cloud
+
+Keterangan:
+Identik dengan Platinum Gold A dalam hal sesi dan kapasitas, perbedaan hanya
+pada frame utama (Minimalis White, bukan Modern Gold) dan tidak ada exclusive album.
+Sesi 30 pose, 20 orang, 120 menit. Add-on tersedia.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Platinum Black A
+--------------------------------------------------------------------------------
+Harga          : Rp 5.500.000
+Kapasitas      : 20 orang (dapat ditambah, lihat bagian Konfigurasi Add-On)
+Jumlah Pose    : 30 pose
+Ganti Kostum   : 2 kali ganti (total 3 kostum tersedia dalam paket)
+Durasi Sesi    : 120 menit
+Frame Utama    : Minimalis Black
+
+Isi Paket (What's Included):
+- 1 Kanvas 24RP + Frame Minimalis Black
+- 1 Exclusive Album 8RP (12 Halaman)
+- 4 Cetak 8RP + UV Coated + Frame
+- 2 Frame 4R
+- 30 Cetak 4R + UV Coated
+- 30 Edited File via Jonas Cloud
+
+Keterangan:
+Identik dengan Platinum White A, perbedaan hanya pada frame utama (Minimalis Black).
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Platinum White B
+--------------------------------------------------------------------------------
+Harga          : Rp 3.500.000
+Kapasitas      : 15 orang (dapat ditambah, lihat bagian Konfigurasi Add-On)
+Jumlah Pose    : 20 pose
+Ganti Kostum   : 1 kali ganti (total 2 kostum tersedia dalam paket)
+Durasi Sesi    : 90 menit
+Frame Utama    : Minimalis White
+
+Isi Paket (What's Included):
+- 1 Kanvas 20RP + Frame Minimalis White
+- 4 Cetak 8RP + UV Coated + Frame
+- 2 Frame 4R
+- 20 Cetak 4R + UV Coated
+- 20 Edited File via Jonas Cloud
+
+Keterangan:
+Identik dengan Platinum Gold B dalam hal sesi dan kapasitas, perbedaan hanya
+pada frame utama (Minimalis White).
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Platinum Black B
+--------------------------------------------------------------------------------
+Harga          : Rp 3.500.000
+Kapasitas      : 15 orang (dapat ditambah, lihat bagian Konfigurasi Add-On)
+Jumlah Pose    : 20 pose
+Ganti Kostum   : 1 kali ganti (total 2 kostum tersedia dalam paket)
+Durasi Sesi    : 90 menit
+Frame Utama    : Minimalis Black
+
+Isi Paket (What's Included):
+- 1 Kanvas 20RP + Frame Minimalis Black
+- 4 Cetak 8RP + UV Coated + Frame
+- 2 Frame 4R
+- 20 Cetak 4R + UV Coated
+- 20 Edited File via Jonas Cloud
+
+Keterangan:
+Identik dengan Platinum Gold B dalam hal sesi dan kapasitas, perbedaan hanya
+pada frame utama (Minimalis Black).
+
+--------------------------------------------------------------------------------
+KONFIGURASI ADD-ON — BERLAKU UNTUK SEMUA PAKET PLATINUM FAMILY
+--------------------------------------------------------------------------------
+Konsumen dapat menambahkan item berikut di luar yang sudah termasuk dalam paket:
+
+Item            | Harga Satuan
+----------------|-----------------------------------
+Tambah Orang    | Rp 25.000 per orang
+Tambah Pose     | Rp 75.000 per pose
+Tambah Durasi   | Rp 500.000 per sesi tambahan
+Tambah Ganti    | - Jika jumlah orang dalam 1x ganti
+Kostum            baju sebanyak 1-5 orang:
+                |   Rp 100.000 per ganti
+                | - Jika lebih dari 5 orang:
+                |   Rp 100.000 + Rp 20.000/orang
+
+Catatan add-on ganti kostum: Biaya tambahan ganti kostum mencerminkan kompensasi
+atas durasi studio yang terpakai untuk aktivitas non-fotografi. Detail lebih lanjut
+lihat dokumen: jonas_02_policies.txt
+
+================================================================================
+SUB-TIPE: CLASSIC
+================================================================================
+Karakteristik: Tampilan manis dan elegan dengan frame Classic Gold. Cocok untuk
+pecinta gaya foto klasik yang ingin kesan mewah dan timeless. Classic hadir dalam
+3 varian berdasarkan kapasitas dan jumlah frame yang disertakan.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Classic Gold A Series
+--------------------------------------------------------------------------------
+Harga          : Rp 2.750.000
+Kapasitas      : 20 orang (dapat ditambah, lihat bagian Konfigurasi Add-On)
+Jumlah Pose    : 10 pose
+Ganti Kostum   : 0 (tidak include, dapat ditambah via add-on)
+Durasi Sesi    : 45 menit
+Frame          : Classic Gold
+
+Isi Paket (What's Included):
+- 1 Cetak Kanvas 20RP + Frame Classic Gold
+- 1 Cetak Kanvas 16RP + Frame Classic Gold
+- 1 Cetak Kanvas 12RP + Frame Classic Gold
+- 2 Frame 4R
+- 10 Cetak 4R + UV Coated
+- 10 Edited File via Jonas Cloud
+
+Keterangan:
+Paket seri 3 kanvas — cocok untuk keluarga besar yang ingin tampilan galeri
+di rumah dengan 3 ukuran frame berbeda. 10 pose (10 gaya berbeda). Durasi 45 menit.
+Jika datang lebih dari 20 orang, dapat menambah orang, pose, dan ganti kostum.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Classic Gold B Series
+--------------------------------------------------------------------------------
+Harga          : Rp 1.750.000
+Kapasitas      : 10 orang (dapat ditambah, lihat bagian Konfigurasi Add-On)
+Jumlah Pose    : 8 pose
+Ganti Kostum   : 0 (tidak include, dapat ditambah via add-on)
+Durasi Sesi    : 35 menit
+Frame          : Classic Gold
+
+Isi Paket (What's Included):
+- 1 Cetak Kanvas 16RP + Frame Classic Gold
+- 1 Cetak Kanvas 12RP + Frame Classic Gold
+- 2 Frame 4R
+- 8 Cetak 4R + UV Coated
+- 8 Edited File via Jonas Cloud
+
+Keterangan:
+Paket seri 2 kanvas untuk keluarga inti. 8 pose, 10 orang, 35 menit.
+Dapat menambah orang, pose, dan ganti kostum via add-on.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Classic Gold C
+--------------------------------------------------------------------------------
+Harga          : Rp 1.200.000
+Kapasitas      : 5 orang (dapat ditambah, lihat bagian Konfigurasi Add-On)
+Jumlah Pose    : 6 pose
+Ganti Kostum   : 0 (tidak include, dapat ditambah via add-on)
+Durasi Sesi    : 30 menit
+Frame          : Classic Gold
+
+Isi Paket (What's Included):
+- 1 Cetak 16RP + UV Coated + Frame Classic Gold
+- 2 Frame 4R
+- 6 Cetak 4R + UV Coated
+- 6 Edited File via Jonas Cloud
+
+Keterangan:
+Paket entry-level Classic dengan 1 frame besar. Cocok untuk keluarga kecil.
+6 pose, 5 orang, 30 menit. Dapat menambah orang, pose, dan ganti kostum via add-on.
+
+--------------------------------------------------------------------------------
+KONFIGURASI ADD-ON — BERLAKU UNTUK SEMUA PAKET CLASSIC FAMILY
+--------------------------------------------------------------------------------
+(Sama dengan add-on Platinum — lihat tabel di atas)
+Tambah Orang    : Rp 25.000 per orang
+Tambah Pose     : Rp 75.000 per pose
+Tambah Durasi   : Rp 500.000 per sesi tambahan
+Tambah Ganti Kostum: (lihat tabel Platinum di atas untuk detailnya)
+
+================================================================================
+SUB-TIPE: MINIMALIS
+================================================================================
+Karakteristik: Gaya simpel namun tetap modern. Menggunakan frame Minimalis
+(tersedia warna White/Putih dan Black/Hitam). Abadi dan cocok untuk dekorasi
+rumah bergaya kontemporer. Minimalis hadir dalam beberapa varian berdasarkan
+kapasitas, jumlah frame, dan warna frame.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Minimalis A
+--------------------------------------------------------------------------------
+Harga          : Rp 1.850.000
+Kapasitas      : 20 orang (dapat ditambah, lihat bagian Konfigurasi Add-On)
+Jumlah Pose    : 10 pose
+Ganti Kostum   : 0 (tidak include, dapat ditambah via add-on)
+Durasi Sesi    : 45 menit
+Frame          : Minimalis — PILIHAN WARNA: Putih atau Hitam (dipilih saat pemesanan)
+                 Isi paket identik untuk kedua pilihan warna, hanya warna frame besar berbeda.
+                 Frame 4R sama untuk semua pilihan warna.
+
+Isi Paket (What's Included):
+- 1 Cetak 24RP + UV Coated + Frame Minimalis (Putih atau Hitam, sesuai pilihan)
+- 2 Frame 4R
+- 10 Cetak 4R + UV Coated
+- 10 Edited File via Jonas Cloud
+
+Keterangan:
+1 frame besar ukuran 24RP untuk keluarga besar. 10 pose, 20 orang, 45 menit.
+Konsumen memilih warna frame (Putih atau Hitam) saat pemesanan.
+Dapat menambah orang, pose, dan ganti kostum via add-on.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Minimalis B
+--------------------------------------------------------------------------------
+Harga          : Rp 1.250.000
+Kapasitas      : 10 orang (dapat ditambah, lihat bagian Konfigurasi Add-On)
+Jumlah Pose    : 8 pose
+Ganti Kostum   : 0 (tidak include, dapat ditambah via add-on)
+Durasi Sesi    : 35 menit
+Frame          : Minimalis — PILIHAN WARNA: Putih atau Hitam (dipilih saat pemesanan)
+                 Isi paket identik untuk kedua pilihan warna, hanya warna frame besar berbeda.
+                 Frame 4R sama untuk semua pilihan warna.
+
+Isi Paket (What's Included):
+- 1 Cetak 20RP + UV Coated + Frame Minimalis (Putih atau Hitam, sesuai pilihan)
+- 2 Frame 4R
+- 8 Cetak 4R + UV Coated
+- 8 Edited File via Jonas Cloud
+
+Keterangan:
+1 frame besar ukuran 20RP untuk keluarga inti. 8 pose, 10 orang, 35 menit.
+Konsumen memilih warna frame (Putih atau Hitam) saat pemesanan.
+Dapat menambah orang, pose, dan ganti kostum via add-on.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Minimalis C
+--------------------------------------------------------------------------------
+Harga          : Rp 950.000
+Kapasitas      : 5 orang (dapat ditambah, lihat bagian Konfigurasi Add-On)
+Jumlah Pose    : 6 pose
+Ganti Kostum   : 0 (tidak include, dapat ditambah via add-on)
+Durasi Sesi    : 30 menit
+Frame          : Minimalis — PILIHAN WARNA: Putih atau Hitam (dipilih saat pemesanan)
+                 Isi paket identik untuk kedua pilihan warna, hanya warna frame besar berbeda.
+                 Frame 4R sama untuk semua pilihan warna.
+
+Isi Paket (What's Included):
+- 1 Cetak 16RP + UV Coated + Frame Minimalis (Putih atau Hitam, sesuai pilihan)
+- 2 Frame 4R
+- 6 Cetak 4R + UV Coated
+- 6 Edited File via Jonas Cloud
+
+Keterangan:
+Entry-level Minimalis dengan pilihan warna frame. 6 pose, 5 orang, 30 menit.
+Konsumen memilih warna frame (Putih atau Hitam) saat pemesanan.
+Dapat menambah orang, pose, dan ganti kostum via add-on.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Minimalis Twin
+--------------------------------------------------------------------------------
+Harga          : Rp 950.000
+Kapasitas      : 5 orang (dapat ditambah, lihat bagian Konfigurasi Add-On)
+Jumlah Pose    : 6 pose
+Ganti Kostum   : 0 (tidak include, dapat ditambah via add-on)
+Durasi Sesi    : 30 menit
+Frame          : 2 Cetak 12RP + Frame Minimalis (2 frame kembar)
+                 PILIHAN WARNA: Putih atau Hitam (dipilih saat pemesanan)
+                 Isi paket identik untuk kedua pilihan warna, hanya warna frame besar berbeda.
+                 Frame 4R sama untuk semua pilihan warna.
+
+Isi Paket (What's Included):
+- 2 Cetak 12RP + UV Coated + Frame Minimalis (Putih atau Hitam, sesuai pilihan)
+- 2 Frame 4R
+- 6 Cetak 4R + UV Coated
+- 6 Edited File via Jonas Cloud
+
+Keterangan:
+Unik karena menghasilkan 2 frame dengan ukuran sama (12RP) yang bisa dipajang
+berdampingan — cocok sebagai set pasangan atau kenangan dua kelompok berbeda.
+6 pose, 5 orang, 30 menit. Konsumen memilih warna frame (Putih atau Hitam) saat pemesanan.
+Dapat menambah orang, pose, dan ganti kostum via add-on.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Minimalis Black A Series
+--------------------------------------------------------------------------------
+Harga          : Rp 1.850.000
+Kapasitas      : 20 orang (dapat ditambah, lihat bagian Konfigurasi Add-On)
+Jumlah Pose    : 10 pose
+Ganti Kostum   : 0 (tidak include, dapat ditambah via add-on)
+Durasi Sesi    : 45 menit
+Frame          : Minimalis Black (3 frame berbeda ukuran)
+
+Isi Paket (What's Included):
+- 1 Cetak 20RP + UV Coated + Frame Minimalis Hitam
+- 1 Cetak 16RP + UV Coated + Frame Minimalis Hitam
+- 1 Cetak 12RP + UV Coated + Frame Minimalis Hitam
+- 2 Frame 4R
+- 10 Cetak 4R + UV Coated
+- 10 Edited File via Jonas Cloud
+
+Keterangan:
+Paket seri 3 frame hitam berbeda ukuran — tampilan modern dan tegas. 10 pose,
+20 orang, 45 menit. Dapat menambah orang, pose, dan ganti kostum via add-on.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Minimalis White A Series
+--------------------------------------------------------------------------------
+Harga          : Rp 1.850.000
+Kapasitas      : 20 orang (dapat ditambah, lihat bagian Konfigurasi Add-On)
+Jumlah Pose    : 10 pose
+Ganti Kostum   : 0 (tidak include, dapat ditambah via add-on)
+Durasi Sesi    : 45 menit
+Frame          : Minimalis White (3 frame berbeda ukuran)
+
+Isi Paket (What's Included):
+- 1 Cetak 20RP + UV Coated + Frame Minimalis Putih
+- 1 Cetak 16RP + UV Coated + Frame Minimalis Putih
+- 1 Cetak 12RP + UV Coated + Frame Minimalis Putih
+- 2 Frame 4R
+- 10 Cetak 4R + UV Coated
+- 10 Edited File via Jonas Cloud
+
+Keterangan:
+Sama dengan Black A Series, versi warna frame putih. 10 pose, 20 orang, 45 menit.
+Dapat menambah orang, pose, dan ganti kostum via add-on.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Minimalis Black B Series
+--------------------------------------------------------------------------------
+Harga          : Rp 1.250.000
+Kapasitas      : 10 orang (dapat ditambah, lihat bagian Konfigurasi Add-On)
+Jumlah Pose    : 8 pose
+Ganti Kostum   : 0 (tidak include, dapat ditambah via add-on)
+Durasi Sesi    : 35 menit
+Frame          : Minimalis Black (2 frame berbeda ukuran)
+
+Isi Paket (What's Included):
+- 1 Cetak 16RP + UV Coated + Frame Minimalis Hitam
+- 1 Cetak 12RP + UV Coated + Frame Minimalis Hitam
+- 2 Frame 4R
+- 8 Cetak 4R + UV Coated
+- 8 Edited File via Jonas Cloud
+
+Keterangan:
+Paket seri 2 frame hitam. Cocok untuk keluarga inti. 8 pose, 10 orang, 35 menit.
+Dapat menambah orang, pose, dan ganti kostum via add-on.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Minimalis White B Series
+--------------------------------------------------------------------------------
+Harga          : Rp 1.250.000
+Kapasitas      : 10 orang (dapat ditambah, lihat bagian Konfigurasi Add-On)
+Jumlah Pose    : 8 pose
+Ganti Kostum   : 0 (tidak include, dapat ditambah via add-on)
+Durasi Sesi    : 35 menit
+Frame          : Minimalis White (2 frame berbeda ukuran)
+
+Isi Paket (What's Included):
+- 1 Cetak 16RP + UV Coated + Frame Minimalis Putih
+- 1 Cetak 12RP + UV Coated + Frame Minimalis Putih
+- 2 Frame 4R
+- 8 Cetak 4R + UV Coated
+- 8 Edited File via Jonas Cloud
+
+Keterangan:
+Sama dengan Black B Series, versi warna frame putih. 8 pose, 10 orang, 35 menit.
+Dapat menambah orang, pose, dan ganti kostum via add-on.
+
+--------------------------------------------------------------------------------
+KONFIGURASI ADD-ON — BERLAKU UNTUK SEMUA PAKET MINIMALIS FAMILY
+--------------------------------------------------------------------------------
+(Sama dengan add-on Platinum)
+Tambah Orang    : Rp 25.000 per orang
+Tambah Pose     : Rp 75.000 per pose
+Tambah Durasi   : Rp 500.000 per sesi tambahan
+Tambah Ganti Kostum: (lihat tabel Platinum di atas untuk detailnya)
+
+================================================================================
+SUB-TIPE: VINTAGE (COFFEE COLOR)
+================================================================================
+Karakteristik: Foto bergaya vintage yang membangkitkan nuansa nostalgia dengan
+tampilan coffee color (sepia/cokelat). Menggunakan frame Natural. Daya tarik
+unik pada estetika foto. Tersedia 1 varian dalam kategori Family.
+
+Catatan penting: Mengingat hasil akhir adalah cetak dengan ukuran relatif kecil,
+penambahan jumlah orang sangat terbatas.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Coffee Color
+--------------------------------------------------------------------------------
+Harga          : Rp 450.000
+Kapasitas      : 5 orang (penambahan orang SANGAT TERBATAS karena ukuran cetak kecil)
+Jumlah Pose    : 5 pose
+Ganti Kostum   : 0 (tidak include, tidak disebutkan bisa ditambah)
+Durasi Sesi    : 25 menit
+Frame          : Frame Natural
+
+Isi Paket (What's Included):
+- 1 Cetak 12R + UV Coated + Frame Natural
+- 2 Frame 4R
+- 5 Cetak 4R + UV Coated
+- 5 Edited File via Jonas Cloud
+
+Keterangan:
+Foto bernuansa vintage/sepia. 5 pose (5 gaya berbeda), 5 orang, 25 menit.
+Dapat menambah orang dan pose, namun sangat terbatas karena ukuran cetak yang
+relatif kecil. Tidak ada keterangan penambahan ganti kostum pada paket ini.
+
+================================================================================
+SUB-TIPE: HOME DECOR
+================================================================================
+Karakteristik: Gaya kasual dan bersih. Menggunakan frame Minimalis bezel-less
+yang menonjolkan estetika modern dan sleek. Output berupa kumpulan frame yang
+bisa ditata sebagai dekorasi dinding rumah. Home Decor hadir dalam 4 varian (A, B, C, D)
+berdasarkan jumlah frame, kapasitas, dan durasi.
+
+Catatan: Harga yang tercantum adalah harga normal. Tidak ada keterangan ganti kostum
+pada paket Home Decor D; untuk paket A, B, dan C konsumen dapat menambah pose dan orang.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Home Decor A
+--------------------------------------------------------------------------------
+Harga          : Rp 1.750.000
+Kapasitas      : 10 orang (dapat ditambah, lihat bagian Konfigurasi Add-On)
+Jumlah Pose    : 10 pose
+Ganti Kostum   : 0 (tidak include dalam paket)
+Durasi Sesi    : 45 menit
+Frame          : Minimalis (bezel-less)
+
+Isi Paket (What's Included):
+- 10 Cetak 8RP + UV Coated + Frame Minimalis
+- 8 Cetak 4R + UV Coated + Frame Minimalis
+- 2 Cetak 4R + UV Coated + Frame Double
+- 10 Edited File via Jonas Cloud
+
+Keterangan:
+Paket terbesar Home Decor — menghasilkan total 20 frame untuk dekorasi dinding.
+10 pose, 10 orang, 45 menit. Dapat menambah orang, pose, dan ganti kostum via add-on.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Home Decor B
+--------------------------------------------------------------------------------
+Harga          : Rp 1.250.000
+Kapasitas      : 5 orang (dapat ditambah, lihat bagian Konfigurasi Add-On)
+Jumlah Pose    : 8 pose
+Ganti Kostum   : 0 (tidak include dalam paket)
+Durasi Sesi    : 35 menit
+Frame          : Minimalis (bezel-less)
+
+Isi Paket (What's Included):
+- 8 Cetak 8RP + UV Coated + Frame Minimalis
+- 2 Frame 4R
+- 8 Cetak 4R + UV Coated
+- 8 Edited File via Jonas Cloud
+
+Keterangan:
+Paket menengah Home Decor — 8 frame besar untuk dekorasi dinding. 8 pose,
+5 orang, 35 menit. Dapat menambah orang, pose, dan ganti kostum via add-on.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Home Decor C
+--------------------------------------------------------------------------------
+Harga          : Rp 750.000
+Kapasitas      : 5 orang (dapat ditambah, lihat bagian Konfigurasi Add-On)
+Jumlah Pose    : 5 pose
+Ganti Kostum   : 0 (tidak include dalam paket)
+Durasi Sesi    : 30 menit
+Frame          : Minimalis (bezel-less)
+
+Isi Paket (What's Included):
+- 5 Cetak 8RP + UV Coated + Frame Minimalis
+- 2 Frame 4R
+- 5 Cetak 4R + UV Coated
+- 5 Edited File via Jonas Cloud
+
+Keterangan:
+Paket menengah-bawah Home Decor — 5 frame besar. 5 pose, 5 orang, 30 menit.
+Dapat menambah orang, pose, dan ganti kostum via add-on.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Home Decor D
+--------------------------------------------------------------------------------
+Harga          : Rp 450.000
+Kapasitas      : 3 orang (dapat ditambah, lihat bagian Konfigurasi Add-On)
+Jumlah Pose    : 3 pose
+Ganti Kostum   : 0 (tidak include; tidak ada keterangan penambahan ganti kostum)
+Durasi Sesi    : 20 menit
+Frame          : Minimalis (bezel-less)
+
+Isi Paket (What's Included):
+- 2 Cetak 8RP + UV Coated + Frame Minimalis
+- 2 Frame 4R
+- 3 Cetak 4R + UV Coated
+- 3 Edited File via Jonas Cloud
+
+Keterangan:
+Entry-level Home Decor — 2 frame besar untuk keluarga inti/kecil. 3 pose,
+3 orang, 20 menit. Dapat menambah orang dan pose. Ganti kostum tidak tersedia
+untuk paket ini.
+
+--------------------------------------------------------------------------------
+KONFIGURASI ADD-ON — BERLAKU UNTUK PAKET HOME DECOR A, B, DAN C
+--------------------------------------------------------------------------------
+(Sama dengan add-on Platinum)
+Tambah Orang    : Rp 25.000 per orang
+Tambah Pose     : Rp 75.000 per pose
+Tambah Durasi   : Rp 500.000 per sesi tambahan
+Tambah Ganti Kostum: (lihat tabel Platinum di atas — berlaku untuk A, B, C saja)
+
+Catatan: Paket Home Decor D hanya dapat menambah orang dan pose.
+Ganti kostum tidak tersedia untuk paket Home Decor D.
+
+================================================================================
+PANDUAN CEPAT PERBANDINGAN PAKET FAMILY
+================================================================================
+
+Sub-tipe    | Ciri Khas               | Harga Mulai   | Paket Tersedia
+------------|-------------------------|---------------|------------------------
+Platinum    | Premium, priority access| Rp 3.500.000  | Gold A/B, White A/B,
+            | frame kanvas besar      |               | Black A/B (6 varian)
+Classic     | Frame Classic Gold      | Rp 1.200.000  | Gold C, Gold A Series,
+            | elegan & timeless       |               | Gold B Series (3 varian)
+Minimalis   | Modern, simpel,         | Rp 950.000    | A, B, C, Twin,
+            | frame hitam/putih       |               | Black A/B Series,
+            |                         |               | White A/B Series (8 var)
+Vintage     | Nuansa sepia/coffee     | Rp 450.000    | Coffee Color (1 varian)
+            | frame natural           |               |
+Home Decor  | Multi-frame dekorasi    | Rp 450.000    | A, B, C, D (4 varian)
+            | dinding, bezel-less     |               |
+
+================================================================================
+CATATAN PENTING UNTUK AI AGENT
+================================================================================
+1. "Pose" di Jonas = gaya/komposisi foto, BUKAN jumlah jepretan kamera. Dalam
+   1 pose, fotografer mengambil banyak klik. Jika konsumen bertanya "30 pose
+   berarti 30 foto?", jawab: tidak, 30 pose berarti 30 gaya berbeda, jumlah
+   foto aktual jauh lebih banyak.
+
+2. Kostum adalah milik konsumen. Jonas tidak menyewakan kostum.
+
+3. "2 Ganti Kostum" = total 3 kostum (1 awal + 2 ganti gratis). "0 Ganti
+   Kostum" = hanya 1 kostum, kecuali ditambah via add-on (jika paket mengizinkan).
+
+4. Harga dalam dokumen ini adalah harga NORMAL, bukan harga promo.
+   Untuk informasi promo, lihat dokumen promo terpisah.
+
+5. Untuk aturan reservasi, go show, dan kebijakan operasional lainnya,
+   lihat dokumen: jonas_02_policies.txt
+
+6. Untuk panduan rekomendasi produk dan konteks bisnis,
+   lihat dokumen: jonas_03_business_context.txt
+
+================================================================================
+AKHIR DOKUMEN 01 — FAMILY STUDIO PRODUCTS
+================================================================================

@@ -1,0 +1,77 @@
+================================================================================
+JONAS PHOTO — KNOWLEDGE BASE
+Dokumen: 05 — Referensi Ukuran Foto
+Versi: 1.0
+Catatan: Dokumen ini berisi referensi ukuran foto standar yang digunakan Jonas
+Photo. Digunakan sebagai acuan ketika konsumen atau AI agent perlu memahami
+ukuran fisik dari produk cetak yang tertera dalam paket.
+================================================================================
+
+--------------------------------------------------------------------------------
+TABEL UKURAN FOTO STANDAR
+--------------------------------------------------------------------------------
+Kode satuan foto menggunakan R (Regular) dan RP (Regular Panoramic/Portrait).
+RP memiliki sisi panjang lebih panjang dibanding R pada angka yang sama.
+Contoh: 8R = 20x25 cm, sedangkan 8RP = 20x30 cm.
+
+Satuan Foto  | Dalam Inch    | Dalam Cm (±)  | Ukuran File Ideal
+-------------|---------------|---------------|-------------------
+2R           | 2.5 x 3.5     | 6 x 9         | 0.7875 MP
+3R           | 3.5 x 5       | 9 x 13        | 1.575 MP
+4R           | 4 x 6         | 10 x 15       | 2.16 MP
+5R           | 5 x 7         | 13 x 18       | 3.15 MP
+6R           | 6 x 8         | 15 x 20       | 4.32 MP
+8R           | 8 x 10        | 20 x 25       | 7.2 MP
+8RP          | 8 x 12        | 20 x 30       | 8.64 MP
+10R          | 10 x 12       | 25 x 30       | 10.8 MP
+11R          | 11 x 14       | 28 x 35       | 13.86 MP
+12R          | 12 x 16       | 30 x 40       | 17.28 MP
+12RP         | 12 x 18       | 30 x 45       | 19.44 MP
+16R          | 16 x 20       | 40 x 50       | 28.8 MP
+16RP         | 16 x 24       | 40 x 60       | 34.56 MP
+20R          | 20 x 24       | 50 x 60       | 43.2 MP
+20RP         | 20 x 28       | 50 x 70       | 50.4 MP
+24R          | 24 x 32       | 60 x 80       | 69.12 MP
+24RP         | 24 x 36       | 60 x 90       | 77.76 MP
+
+--------------------------------------------------------------------------------
+PANDUAN CEPAT UKURAN YANG SERING MUNCUL DALAM PAKET
+--------------------------------------------------------------------------------
+
+Ukuran    | Cm (±)    | Konteks Penggunaan di Paket Jonas
+----------|-----------|--------------------------------------------------
+4R        | 10 x 15   | Ukuran cetak kecil standar — untuk souvenir,
+          |           | dibagikan ke anggota keluarga/peserta foto.
+          |           | Hampir semua paket menyertakan cetak 4R.
+8RP       | 20 x 30   | Ukuran menengah — cocok untuk dipajang di meja
+          |           | atau rak. Sering disertakan dengan frame pada
+          |           | paket Platinum.
+12RP      | 30 x 45   | Ukuran besar — frame dinding. Hadir pada paket
+          |           | Minimalis Twin, Classic B Series, dan beberapa
+          |           | paket Graduation.
+16RP      | 40 x 60   | Ukuran besar — frame dinding utama pada banyak
+          |           | paket Classic dan Minimalis.
+20RP      | 50 x 70   | Ukuran sangat besar — frame dinding utama pada
+          |           | paket Platinum B dan beberapa paket Minimalis.
+24RP      | 60 x 90   | Ukuran terbesar — kanvas/frame utama pada paket
+          |           | Platinum A (Family dan Graduation).
+
+--------------------------------------------------------------------------------
+CATATAN PENTING UNTUK AI AGENT
+--------------------------------------------------------------------------------
+1. Ketika konsumen bertanya "seberapa besar foto yang didapat?", gunakan tabel
+   di atas untuk mengonversi kode ukuran (misal 24RP) ke ukuran cm atau inch
+   yang lebih mudah dipahami konsumen.
+
+2. "RP" memiliki sisi panjang lebih panjang dibanding "R" pada angka yang sama.
+   Selalu gunakan tabel untuk memastikan konversi yang akurat.
+
+3. Ukuran file ideal (dalam MP/Megapixel) dapat digunakan untuk menjawab
+   pertanyaan konsumen tentang kualitas file digital yang diterima via Jonas Cloud.
+
+4. Semua ukuran dalam kolom "Dalam Cm" adalah perkiraan (±) karena konversi
+   dari inch ke cm menghasilkan angka desimal yang dibulatkan.
+
+================================================================================
+AKHIR DOKUMEN 05 — REFERENSI UKURAN FOTO
+================================================================================

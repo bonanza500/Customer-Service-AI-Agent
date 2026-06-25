@@ -1,0 +1,214 @@
+================================================================================
+JONAS PHOTO — KNOWLEDGE BASE
+Dokumen: 02 — Kebijakan & Aturan Operasional
+Versi: 1.0
+Catatan: Dokumen ini berisi kebijakan yang berlaku lintas produk. Jika ada
+perubahan kebijakan, update hanya dokumen ini tanpa menyentuh dokumen produk.
+================================================================================
+
+--------------------------------------------------------------------------------
+1. SISTEM PEMESANAN: RESERVASI DAN GO SHOW (LANGSUNG/WALK-IN)
+--------------------------------------------------------------------------------
+Jonas Photo menyediakan 2 cara bagi konsumen untuk menggunakan layanan studio:
+
+A. RESERVASI
+   - Pemesanan dilakukan SEBELUM hari H melalui website Jonas Photo, ada produk yang bisa di pesan H-1 pemotretan, ada juga yang lebih dari H-1, bisa langsung simulasi di website.
+	
+   - Pembayaran dilakukan secara PENUH (full payment) saat checkout di website.
+   - Reservasi memberikan kepastian jadwal sesi foto pada tanggal dan waktu
+     yang dipilih.
+   - Batas minimum harga paket yang dapat direservasi:
+     * Kategori Family    : Rp 950.000 ke atas
+     * Kategori Maternity : saat ini, hanya Go Show/langsung datang ke store
+     * Kategori Group 	  : Semua paket bisa di reservasi
+     * Kategori Team      : Semua paket bisa di reservasi
+     * Kategori Graduation: Rp 950.000 ke atas
+     * Kategori Teens	  : saat ini, hanya Go Show/langsung datang ke store
+     * Kategori Kids	  : saat ini, hanya Go Show/langsung datang ke store
+     * Kategori Prewedding: Rp 950.000 ke atas
+     * Kategori Pasphoto  : saat ini, hanya Go Show/langsung datang ke store
+     * Kategori Selfphoto : Semua paket bisa di reservasi
+     * Kategori Newborn   : Semua paket bisa di reservasi
+   - Paket dengan harga di bawah batas minimum tersebut TIDAK dapat direservasi
+     dan hanya tersedia melalui sistem go show.
+
+B. GO SHOW (WALK-IN / LANGSUNG DATANG)
+   - Konsumen datang langsung ke store pada hari H tanpa reservasi sebelumnya.
+   - Semua paket tersedia melalui go show (tidak ada batasan harga minimum).
+
+--------------------------------------------------------------------------------
+2. ALUR LAYANAN (BERLAKU UNTUK SEMUA PAKET STUDIO)
+--------------------------------------------------------------------------------
+Langkah 1: Pemesanan
+   - Reservasi via website (sebelum hari H), atau
+   - Langsung datang ke store (go show)
+
+Langkah 2: Pembayaran
+   - Reservasi: Bayar penuh saat checkout di website
+   - Go show: Bayar di store setelah membuat order
+
+Langkah 3: Pengambilan Antrean
+   - Konsumen mengambil nomor antrean di store
+
+Langkah 4: Sesi Foto
+   - Konsumen menjalani sesi pemotretan sesuai paket yang dipilih
+
+Langkah 5: Pemilihan Foto
+   - Setelah sesi selesai, konsumen memilih foto dari hasil pemotretan
+   - Berlaku untuk sebagian besar produk foto studio
+   - Jumlah foto yang dipilih sesuai dengan ketentuan paket
+
+Langkah 6: Produksi
+   - File yang dipilih masuk ke proses editing dan penyelesaian produk
+   - Termasuk kustomisasi jika ada permintaan tambahan dari konsumen
+
+Langkah 7: Selesai / Pengambilan Produk
+   - Produk jadi dapat diambil sesuai estimasi waktu produksi
+
+   - Paket pasphoto tidak ada proses preview
+
+--------------------------------------------------------------------------------
+3. KEBIJAKAN KOSTUM
+--------------------------------------------------------------------------------
+A. KEPEMILIKAN KOSTUM
+   Semua kostum/pakaian/baju yang digunakan dalam sesi foto adalah MILIK KONSUMEN.
+   Jonas Photo tidak menyediakan layanan sewa kostum.
+
+B. SISTEM GANTI KOSTUM
+   - Setiap paket studio mencantumkan jumlah "Ganti Kostum" yang termasuk dalam paket.
+   - Cara membaca: "2 Ganti Kostum" berarti konsumen dapat foto menggunakan
+     TOTAL 3 KOSTUM (kostum pertama saat mulai + 2 kali ganti = 3 kostum berbeda).
+   - "0 Ganti Kostum" berarti paket hanya mencakup 1 kostum. Namun, jika paket
+     mengizinkan add-on ganti kostum, konsumen dapat menambah ganti kostum
+     dengan biaya tambahan.
+   - Jika paket tidak mengizinkan add-on ganti kostum, maka hanya 1 kostum
+     yang dapat digunakan selama sesi, tanpa pengecualian.
+
+C. BIAYA TAMBAHAN GANTI KOSTUM (ADD-ON)
+   Tambahan ganti kostum dikenakan biaya berdasarkan jumlah orang yang berganti
+   dalam 1 kali ganti:
+
+   Jumlah orang per 1x ganti  | Biaya
+   ---------------------------|---------------------------
+   1 – 5 orang                | Rp 100.000 per ganti
+   Lebih dari 5 orang         | Rp 100.000 + Rp 20.000 per orang
+
+   Contoh: 8 orang ganti kostum 1x = Rp 100.000 + (3 x Rp 20.000) = Rp 160.000
+
+D. ALASAN BIAYA GANTI KOSTUM
+   Biaya tambahan ganti kostum merupakan kompensasi atas waktu studio yang
+   terpakai untuk aktivitas non-fotografi. Setiap paket memiliki durasi yang
+   ketat. Proses mengganti pakaian, terutama untuk keluarga besar, membutuhkan
+   waktu yang signifikan. Jika satu sesi melebihi durasi karena pergantian kostum,
+   hal ini dapat mengganggu jadwal konsumen berikutnya. Oleh karena itu, ganti
+   kostum di luar yang sudah termasuk paket dikenakan biaya sebagai kompensasi
+   atas durasi studio yang digunakan.
+
+--------------------------------------------------------------------------------
+4. KEBIJAKAN ADD-ON (PENAMBAHAN KONFIGURASI PAKET)
+--------------------------------------------------------------------------------
+Sebagian besar paket studio memungkinkan konsumen untuk menambah item di luar
+yang sudah termasuk dalam paket. Berikut adalah tarif add-on yang berlaku secara
+umum (dapat berbeda antar kategori — selalu verifikasi dengan dokumen produk
+spesifik):
+
+Item Add-On     | Tarif
+----------------|----------------------------------------
+Tambah Orang    | Rp 25.000 per orang
+Tambah Pose     | Rp 75.000 per pose
+Tambah Durasi   | Rp 500.000 per sesi tambahan
+Tambah Ganti    | Lihat Bagian 3C di atas
+Kostum          |
+
+Catatan:
+- Tidak semua paket mengizinkan semua jenis add-on.
+- Selalu periksa keterangan "Informasi Produk" pada masing-masing paket
+  untuk mengetahui add-on apa yang tersedia.
+- Untuk kategori Family, Graduation, dan Prewedding: add-on mengikuti
+  tarif di atas dan berlaku pada sebagian besar paketnya.
+
+--------------------------------------------------------------------------------
+5. LAYANAN YANG TERSEDIA DI JONAS PHOTO
+--------------------------------------------------------------------------------
+Jonas Photo memiliki 3 jenis layanan utama:
+
+1. PHOTO STUDIO
+   Layanan sesi foto profesional di studio dengan berbagai kategori dan paket.
+   Pemesanan via website (reservasi) atau langsung di store (go show).
+
+2. PRINTING (CETAK FOTO)
+   Layanan cetak foto berkualitas, termasuk:
+   - Cetak foto custom
+   - Kanvas dan kolase
+   - Produk frame
+   Tersedia via website dan store.
+
+3. PHOTO FRAME
+   Frame foto dari ukuran kecil hingga besar.
+   Dapat dieksplorasi langsung di store secara fisik.
+
+--------------------------------------------------------------------------------
+6. LOKASI STORE JONAS PHOTO
+--------------------------------------------------------------------------------
+Total: 11 cabang + platform online
+
+BANDUNG (8 cabang):
+   - Banda
+   - Buah Batu
+   - Ciwalk (Cihampelas Walk)
+   - Festival Citylink
+   - Jatinangor
+   - Cimahi
+   - KBP (Kota Baru Parahyangan)
+   - Ujung Berung
+
+
+TANGERANG:
+   - Alam Sutera
+
+SEMARANG:
+   - (1 cabang)
+
+BEKASI:
+   - Grand Metropolitan
+
+ONLINE:
+   - Platform online tersedia untuk reservasi dan layanan cetak
+
+================================================================================
+CATATAN PENTING UNTUK AI AGENT
+================================================================================
+1. Jika konsumen bertanya apakah bisa reservasi suatu paket, periksa harganya:
+   - Family, Graduation, Prewedding: minimum Rp 950.000 untuk bisa reservasi
+   - Di bawah harga tersebut: hanya go show
+
+2. Jika konsumen bertanya soal biaya ganti kostum, jelaskan dengan logika
+   manajemen durasi (lihat Bagian 3D) agar konsumen memahami alasannya,
+   bukan sekadar menyebut angkanya saja.
+
+3. Jika konsumen tidak mau/bisa reservasi, arahkan ke go show dengan
+   mengingatkan bahwa ketersediaan slot bergantung pada kondisi store di hari H.
+
+4. Untuk detail produk spesifik per kategori, lihat dokumen produk:
+   - jonas_01_family_studio_products.txt (kategori Family)
+   - (kategori lain akan ditambahkan ke dokumen terpisah)
+
+5. Untuk konteks bisnis dan panduan rekomendasi produk, lihat:
+   - jonas_03_business_context.txt
+
+--------------------------------------------------------------------------------
+PANDUAN KLASIFIKASI PAKET (ANTI-HALUSINASI)
+--------------------------------------------------------------------------------
+1. JANGAN PERNAH membuat asumsi, menambahkan varian nama paket, atau menciptakan 
+   istilah baru yang tidak tertulis secara eksplisit di dokumen produk spesifik 
+   (contoh dilarang keras: mengarang paket "Party Room", "Deluxe", atau "Reguler" 
+   jika dokumen produk terkait tidak menyebutkannya).
+2. Jika suatu kategori di dokumen produknya hanya mencantumkan 1 nama paket, 
+   maka tegaskan kepada pelanggan bahwa layanan tersebut hanya memiliki satu pilihan 
+   paket tunggal yang mutlak.
+3. Selalu prioritaskan batasan jumlah isi paket, durasi, dan output cetak persis 
+   seperti yang tertulis pada dokumen panduan masing-masing produk.
+
+================================================================================
+AKHIR DOKUMEN 02 — KEBIJAKAN & ATURAN OPERASIONAL
+================================================================================

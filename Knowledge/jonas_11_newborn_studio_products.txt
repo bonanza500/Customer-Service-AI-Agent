@@ -1,0 +1,151 @@
+================================================================================
+JONAS PHOTO — KNOWLEDGE BASE
+Dokumen: 11 — Produk Photo Studio Kategori Newborn
+Versi: 1.0
+Catatan: Dokumen ini berisi data produk murni. Harga yang tercantum adalah harga
+normal (bukan harga promo). Jika ada perubahan produk, update hanya dokumen ini.
+================================================================================
+
+--------------------------------------------------------------------------------
+TENTANG KATEGORI NEWBORN
+--------------------------------------------------------------------------------
+Kategori Newborn adalah layanan photo studio Jonas yang dirancang khusus untuk
+mengabadikan momen bayi baru lahir (usia 0–28 hari). Sesi newborn membutuhkan
+treatment dan penanganan khusus karena kondisi fisik bayi yang masih sangat
+rentan — tulang yang masih lunak dan kebutuhan pose yang berbeda dari bayi
+yang lebih besar.
+
+Catatan usia:
+- Usia 0–28 hari: sangat disarankan menggunakan paket Newborn
+- Di atas 28 hari: dapat beralih ke paket Kids
+  (lihat dokumen: jonas_10_kids_studio_products.txt)
+
+KETENTUAN KHUSUS KATEGORI NEWBORN:
+- Semua paket Newborn WAJIB dipesan via reservasi minimal 2 hari sebelum hari H
+- Tidak tersedia untuk go-show (walk-in)
+
+Saat ini tersedia 1 produk dalam kategori Newborn dengan 2 varian tampilan:
+- NewBorn Delight Collage A — varian template kolase A
+- NewBorn Delight Collage B — varian template kolase B
+
+Catatan: Secara substansi kedua varian adalah produk yang sama persis.
+Perbedaan hanya pada template layout kolase yang dipilih konsumen.
+
+Semua kostum/pakaian yang digunakan dalam sesi foto adalah milik konsumen.
+Jonas Photo tidak menyediakan layanan sewa kostum. Untuk detail tema dan
+properti yang tersedia, tanyakan ke admin atau lihat di website Jonas.
+
+================================================================================
+DAFTAR PRODUK KATEGORI NEWBORN
+================================================================================
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio NewBorn Delight Collage A
+--------------------------------------------------------------------------------
+Harga          : Rp 1.700.000
+Kapasitas      : 1 orang/bayi (dapat ditambah, lihat Konfigurasi Add-On)
+Jumlah Pose    : 7 pose
+Ganti Kostum   : tidak tersedia
+Durasi Sesi    : 120 menit (dapat ditambah, lihat Konfigurasi Add-On)
+Tema           : 3 tema termasuk dalam paket (2 Tema Basic + 1 Tema Property)
+                 Detail tema tersedia di website Jonas atau tanyakan ke admin
+
+Isi Paket (What's Included):
+- 1 Cetak Kolase 12RP + UV Coated + Blok Putih
+- 1 Cetak 8RP + UV Coated + Blok
+- 2 Frame 4R
+- 7 Cetak 4R
+- 7 File via Jonas Cloud
+
+Keterangan:
+7 pose (7 gaya/komposisi berbeda, jumlah klik aktual lebih banyak). Termasuk
+untuk 1 bayi dan durasi 120 menit. Paket ini menghasilkan 2 cetakan besar:
+1 kolase 12RP dan 1 cetak tunggal 8RP. Varian A menggunakan template layout
+kolase A. Untuk pilihan template, lihat di website Jonas atau tanyakan ke admin.
+Wajib reservasi minimal 2 hari sebelum hari H.
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio NewBorn Delight Collage B
+--------------------------------------------------------------------------------
+Harga          : Rp 1.700.000
+Kapasitas      : 1 orang/bayi (dapat ditambah, lihat Konfigurasi Add-On)
+Jumlah Pose    : 7 pose
+Ganti Kostum   : tidak tersedia
+Durasi Sesi    : 120 menit (dapat ditambah, lihat Konfigurasi Add-On)
+Tema           : 3 tema termasuk dalam paket (2 Tema Basic + 1 Tema Property)
+                 Detail tema tersedia di website Jonas atau tanyakan ke admin
+
+Isi Paket (What's Included):
+- 1 Cetak Kolase 12RP + UV Coated + Blok Putih
+- 1 Cetak 8RP + UV Coated + Blok
+- 2 Frame 4R
+- 7 Cetak 4R
+- 7 File via Jonas Cloud
+
+Keterangan:
+Identik dengan Delight Collage A dalam semua hal. Perbedaan hanya pada template
+layout kolase — varian B menggunakan template layout kolase B. Untuk pilihan
+template, lihat di website Jonas atau tanyakan ke admin.
+Wajib reservasi minimal 2 hari sebelum hari H.
+
+--------------------------------------------------------------------------------
+KONFIGURASI ADD-ON — BERLAKU UNTUK SEMUA PAKET NEWBORN
+--------------------------------------------------------------------------------
+Item              | Harga Satuan        | Keterangan
+------------------|---------------------|----------------------------------------
+Tambah Orang      | Rp 500.000 per orang| -
+Tambah Pose       | Rp 150.000 per pose | -
+Tambah Durasi     | Rp 500.000 per sesi | -
+
+================================================================================
+PANDUAN CEPAT PERBANDINGAN PAKET NEWBORN
+================================================================================
+
+Paket                       | Harga        | Bayi | Pose | Durasi | Beda
+----------------------------|--------------|------|------|--------|------------------
+NewBorn Delight Collage A   | Rp 1.700.000 | 1    | 7    | 120mnt | Template kolase A
+NewBorn Delight Collage B   | Rp 1.700.000 | 1    | 7    | 120mnt | Template kolase B
+
+================================================================================
+CATATAN PENTING UNTUK AI AGENT
+================================================================================
+1. "Pose" di Jonas = gaya/komposisi foto, BUKAN jumlah jepretan kamera. Dalam
+   1 pose, fotografer mengambil banyak klik. Jika konsumen bertanya "7 pose
+   berarti 7 foto?", jawab: tidak, 7 pose berarti 7 gaya berbeda, jumlah
+   foto aktual jauh lebih banyak.
+
+2. WAJIB RESERVASI: Semua paket Newborn harus dipesan via reservasi minimal
+   2 hari sebelum hari H. Tidak bisa go-show/walk-in. Jika konsumen ingin
+   langsung datang tanpa reservasi, informasikan ketentuan ini dengan jelas
+   dan arahkan untuk melakukan reservasi terlebih dahulu.
+
+3. Delight Collage A dan B adalah produk yang SAMA PERSIS — harga, isi paket,
+   kapasitas, pose, durasi, dan add-on identik. Perbedaan hanya pada template
+   layout kolase. Jika konsumen bingung memilih, arahkan ke website Jonas
+   atau admin untuk melihat perbedaan tampilan template.
+
+4. BATASAN USIA: Paket ini untuk bayi usia 0–28 hari. Jika konsumen menanyakan
+   paket untuk bayi di atas 28 hari, arahkan ke kategori Kids.
+
+5. TAMBAH ORANG di Newborn jauh lebih mahal (Rp 500.000/orang) dibanding
+   kategori lain (umumnya Rp 25.000/orang) — karena sesi newborn membutuhkan
+   penanganan khusus. Sampaikan ini dengan jelas jika konsumen bertanya.
+
+6. TEMA: Paket sudah termasuk 3 tema (2 Basic + 1 Property). Untuk detail
+   pilihan tema dan properti yang tersedia, arahkan konsumen ke website Jonas
+   atau tanyakan ke admin — jangan menebak pilihan tema yang tersedia.
+
+7. Kostum adalah milik konsumen. Jonas tidak menyewakan kostum.
+
+8. Harga dalam dokumen ini adalah harga NORMAL, bukan harga promo.
+   Untuk informasi promo, lihat dokumen promo terpisah.
+
+9. Untuk aturan reservasi, go show, dan kebijakan operasional lainnya,
+   lihat dokumen: jonas_02_policies.txt
+
+10. Untuk panduan rekomendasi produk dan konteks bisnis,
+    lihat dokumen: jonas_03_business_context.txt
+
+================================================================================
+AKHIR DOKUMEN 11 — NEWBORN STUDIO PRODUCTS
+================================================================================

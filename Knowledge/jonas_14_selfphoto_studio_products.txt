@@ -1,0 +1,121 @@
+================================================================================
+JONAS PHOTO — KNOWLEDGE BASE
+Dokumen: 14 — Produk Photo Studio Kategori SelfPhoto
+Versi: 1.0
+Catatan: Dokumen ini berisi data produk murni. Harga yang tercantum adalah harga
+normal (bukan harga promo). Jika ada perubahan produk, update hanya dokumen ini.
+================================================================================
+
+--------------------------------------------------------------------------------
+TENTANG KATEGORI SELFPHOTO
+--------------------------------------------------------------------------------
+Kategori SelfPhoto adalah layanan foto mandiri di studio Jonas. Berbeda dari
+kategori lain yang difoto oleh fotografer profesional, SelfPhoto memberikan
+kebebasan kepada konsumen untuk mengambil foto sendiri menggunakan peralatan
+studio yang sudah tersedia — mengekspresikan keceriaan dan keseruan momen
+secara spontan.
+
+Saat ini tersedia 1 produk dalam kategori SelfPhoto:
+- Paket Studio Selfphoto
+
+KETERSEDIAAN STORE:
+Selfphoto tersedia di semua store Jonas KECUALI store Ujung Berung.
+
+CATATAN HARGA:
+Harga berbeda berlaku untuk store tertentu — lihat detail di bagian produk.
+
+================================================================================
+DAFTAR PRODUK KATEGORI SELFPHOTO
+================================================================================
+
+--------------------------------------------------------------------------------
+PRODUK: Paket Studio Selfphoto (Satu-satunya Paket)
+--------------------------------------------------------------------------------
+PENTING UNTUK AI: Kategori SelfPhoto HANYA memiliki 1 (satu) jenis produk ini saja.
+TIDAK ADA variasi produk lain seperti "Selfphoto Reguler", "Selfphoto Party Room", 
+atau paket khusus dekorasi mandiri. Jika konsumen bertanya opsi lain, tegaskan 
+bahwa pilihannya hanya ada paket ini.
+
+Harga          : Rp 100.000 (store reguler)[cite: 2]
+                 Rp 150.000 (store Bekasi dan Tangerang)[cite: 2]
+Kapasitas      : 10 orang[cite: 2]
+Durasi Sesi    : 8 menit[cite: 2]
+Jumlah Pose    : bebas (konsumen mengambil foto sendiri selama durasi berlangsung)[cite: 2]
+
+Isi Paket (What's Included):
+- 2 Cetak Photo Film Strip Jumbo[cite: 2]
+- All Raw File (semua foto yang diambil selama sesi diberikan tanpa seleksi 
+  atau editing)[cite: 2]
+
+Keterangan Cetak:
+Format cetakan menggunakan kertas ukuran 6x8 inci yang dibagi 2 menjadi 2 lembar strip jumbo.[cite: 2]
+Paket ini sudah mencakup strip jumbo secara default. Tidak ada opsi pilihan untuk ukuran 
+strip biasa (4x6 inci), sehingga ukuran strip tidak bisa diubah atau dinegosiasikan.[cite: 2]
+
+Filter : Tersedia pilihan filter langsung di dalam studio[cite: 2]
+Background : Sesuai setup studio masing-masing store (tidak dapat dipilih/di-request)[cite: 2]
+
+--------------------------------------------------------------------------------
+KONFIGURASI ADD-ON — PAKET SELFPHOTO
+--------------------------------------------------------------------------------
+Item              | Harga Satuan   | Keterangan
+------------------|----------------|--------------------------------------------
+Tambah Cetak Strip| Rp 20.000      | Mendapatkan 2 lembar strip jumbo tambahan
+                  |                | (ukuran sama dengan yang ada di paket)
+
+================================================================================
+PANDUAN CEPAT
+================================================================================
+
+Paket           | Harga Reguler | Harga Bekasi/Tgr | Orang | Durasi | Output
+----------------|---------------|------------------|-------|--------|------------------
+Studio Selfphoto| Rp 100.000    | Rp 150.000       | 10    | 8 mnt  | 2 strip + raw file
+
+================================================================================
+CATATAN PENTING UNTUK AI AGENT
+================================================================================
+1. SELFPHOTO TIDAK TERSEDIA di store Ujung Berung. Jika konsumen menanyakan
+   selfphoto untuk store Ujung Berung, sampaikan bahwa layanan ini belum
+   tersedia di store tersebut dan arahkan ke store terdekat lainnya.
+
+2. PERBEDAAN HARGA PER STORE:
+   - Store reguler    : Rp 100.000
+   - Store Bekasi     : Rp 150.000
+   - Store Tangerang  : Rp 150.000
+   Pastikan menyebut harga yang sesuai dengan store tujuan konsumen.
+
+3. KONSEP SELFPHOTO berbeda dari semua kategori lain — tidak ada fotografer
+   yang memotret. Konsumen mengoperasikan kamera sendiri selama 8 menit.
+   Cocok untuk yang ingin sesi foto santai dan spontan bersama teman.
+
+4. "ALL RAW FILE" berarti semua foto yang berhasil diambil selama 8 menit
+   diberikan kepada konsumen tanpa seleksi dan tanpa editing. Jumlah foto
+   tidak dibatasi — tergantung seberapa banyak konsumen mengambil foto
+   selama durasi berlangsung.
+
+5. STRIP JUMBO — dicetak pada kertas 6x8 inci kemudian dibagi 2 menjadi
+   2 lembar strip. Ini berbeda dari strip biasa yang dicetak pada kertas
+   4x6 inci. Paket sudah termasuk strip jumbo (bukan strip biasa).
+
+6. ADD-ON tambah cetak strip: Rp 20.000 untuk 2 lembar strip jumbo tambahan
+   (ukuran sama dengan yang ada di paket).
+
+7. BACKGROUND tidak dapat dipilih — mengikuti setup studio masing-masing store.
+   Jika konsumen ingin tahu tampilan background, arahkan untuk mengunjungi
+   atau menghubungi store tujuan.
+
+8. FILTER tersedia di studio — konsumen dapat memilih filter yang tersedia
+   saat sesi berlangsung.
+
+9. Harga dalam dokumen ini adalah harga NORMAL, bukan harga promo.
+   Untuk informasi promo, lihat dokumen promo terpisah.
+
+10. Untuk aturan reservasi, go show, dan kebijakan operasional lainnya,
+    lihat dokumen: jonas_02_policies.txt
+
+11. Untuk panduan rekomendasi produk dan konteks bisnis,
+    lihat dokumen: jonas_03_business_context.txt
+
+================================================================================
+AKHIR DOKUMEN 14 — SELFPHOTO STUDIO PRODUCTS
+================================================================================

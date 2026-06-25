@@ -1,0 +1,229 @@
+================================================================================
+JONAS PHOTO — KNOWLEDGE BASE
+Dokumen: 16 — Alur Proses Order & Penerimaan Hasil
+Versi: 1.0
+Catatan: Dokumen ini berisi alur proses order untuk semua layanan Jonas Photo.
+Berlaku lintas semua store. Jika ada perubahan alur proses, update dokumen ini.
+================================================================================
+
+--------------------------------------------------------------------------------
+TENTANG DOKUMEN INI
+--------------------------------------------------------------------------------
+Dokumen ini menjelaskan alur proses order untuk 3 layanan utama Jonas Photo:
+1. Photo Studio (instan dan non-instan)
+2. Printing (instan dan non-instan)
+3. Frame
+
+Untuk estimasi waktu pengerjaan spesifik per produk, lihat dokumen terpisah
+yang akan dibuat: jonas_XX_production_time.txt
+
+================================================================================
+LAYANAN 1 — PHOTO STUDIO
+================================================================================
+
+--------------------------------------------------------------------------------
+KONSEP INSTAN vs NON-INSTAN DI PHOTO STUDIO
+--------------------------------------------------------------------------------
+Instan    : Pasfoto dan Selfphoto
+            Semua proses dikerjakan dan diselesaikan oleh team store.
+            Waktu selesai: hitungan jam (tergantung antrian/jumlah order).
+
+Non-Instan: Semua kategori studio selain Pasfoto dan Selfphoto
+            (Family, Maternity, Team, Group, Graduation, Teens, Kids,
+            Newborn, Prewedding, dll.)
+            Dikerjakan di central production.
+            Waktu selesai: hitungan hari.
+
+--------------------------------------------------------------------------------
+ALUR PROSES — PHOTO STUDIO NON-INSTAN
+--------------------------------------------------------------------------------
+
+TAHAP 1 — ORDER / RESERVASI
+   - Konsumen dapat datang langsung (walk-in/go-show) atau melakukan reservasi
+   - Reservasi dapat dilakukan via website Jonas Photo
+   - Khusus paket Newborn: WAJIB reservasi minimal 2 hari sebelum hari H,
+     tidak tersedia untuk walk-in
+
+TAHAP 2 — PEMBAYARAN PERTAMA (CHECKOUT)
+   - Pembayaran dilakukan saat create order, baik di store maupun saat
+     checkout reservasi online
+   - Pembayaran mencakup harga paket yang dipilih beserta add-on yang
+     sudah ditentukan sejak awal (jika ada)
+   - Pembayaran ini wajib diselesaikan sebelum proses berlanjut
+
+TAHAP 3 — AMBIL ANTRIAN / CHECK-IN
+   - Walk-in     : Ambil nomor antrian di store
+   - Reservasi   : Check-in sebelum jadwal pemotretan
+                   PENTING: Jika terlambat check-in, status kembali ke antrian
+                   (tidak mendapat prioritas jadwal reservasi)
+
+TAHAP 4 — SESI PEMOTRETAN
+   - Sesi foto dilakukan sesuai paket yang dipesan
+   - Durasi, jumlah pose, dan ketentuan lain sesuai paket masing-masing
+
+TAHAP 5 — PREVIEW (PEMILIHAN FOTO)
+   - Setelah sesi foto, konsumen memilih foto hasil pemotretan
+   - Proses ini disebut "Preview"
+   - Jumlah foto yang dipilih sesuai ketentuan paket
+
+TAHAP 6 — PEMBAYARAN KEDUA (KONDISIONAL)
+   - Hanya terjadi jika ada penambahan yang dilakukan SETELAH pembayaran
+     pertama — misalnya: tambah pose, tambah orang, atau penambahan lain
+     yang baru diputuskan saat atau setelah sesi pemotretan
+   - Jika tidak ada penambahan, tahap ini dilewati
+   - Estimasi waktu selesai:
+     * Walk-in   : diberikan saat order (tahap 1)
+     * Reservasi : diberikan setelah proses Preview selesai (tahap 5)
+
+TAHAP 7 — PENENTUAN METODE PENERIMAAN
+   - Konsumen menentukan cara menerima hasil jadi:
+     a) Ambil di store
+     b) Kirim ke alamat konsumen
+   - Untuk store di mal: sangat disarankan memilih pengiriman ke alamat
+     karena store mal tidak memiliki storage yang memadai
+
+TAHAP 8 — PROSES PRODUKSI
+   - Foto masuk ke antrian produksi di central production
+   - Untuk estimasi waktu spesifik per produk, lihat: jonas_XX_production_time.txt
+
+TAHAP 9 — PENERIMAAN HASIL JADI
+   - Ambil di store : Konsumen datang ke store sesuai estimasi waktu selesai
+   - Kirim ke alamat: Hasil dikirim ke alamat yang ditentukan saat order
+
+TAHAP 10 — DOWNLOAD FILE
+   - Setelah produksi selesai, konsumen dapat mengunduh file hasil edit
+     via Jonas Cloud sesuai ketentuan paket
+
+--------------------------------------------------------------------------------
+CATATAN KHUSUS PHOTO STUDIO
+--------------------------------------------------------------------------------
+- Produk Photo Studio TIDAK tersedia di marketplace (Shopee)
+- Reservasi hanya tersedia via website Jonas Photo atau langsung di store
+- Konsumen memiliki kebebasan memilih metode penerimaan (ambil/kirim)
+- Untuk store mal, pengiriman ke alamat sangat disarankan
+
+================================================================================
+LAYANAN 2 — PRINTING
+================================================================================
+
+--------------------------------------------------------------------------------
+KONSEP INSTAN vs NON-INSTAN DI PRINTING
+--------------------------------------------------------------------------------
+Instan    : Ukuran hingga 8RP
+            Dikerjakan langsung di store.
+            Waktu selesai: lebih cepat, hitungan jam.
+
+Non-Instan: Ukuran 12R ke atas
+            Dikerjakan di central production.
+            Waktu selesai: hitungan hari.
+
+--------------------------------------------------------------------------------
+ALUR PROSES — PRINTING INSTAN (hingga 8RP)
+--------------------------------------------------------------------------------
+1. Konsumen datang ke store / order via website / order via Shopee
+2. File/foto diserahkan ke team store
+3. Proses cetak dikerjakan langsung di store
+4. Hasil langsung dapat diambil di store (untuk order store)
+   atau dikirim ke alamat (untuk order online)
+
+--------------------------------------------------------------------------------
+ALUR PROSES — PRINTING NON-INSTAN (12R ke atas)
+--------------------------------------------------------------------------------
+1. Konsumen order di store fisik / website / Shopee
+2. Saat order, konsumen menentukan metode penerimaan:
+   a) Ambil di store (khusus order di store fisik)
+   b) Kirim ke alamat
+3. File/foto diserahkan / diunggah
+4. Order masuk ke antrian central production
+5. Konsumen mendapatkan estimasi waktu selesai
+6. Hasil jadi dikirim ke alamat atau diambil di store sesuai pilihan
+
+Catatan:
+- Order via marketplace (Shopee) dan website: hanya tersedia opsi kirim
+  ke alamat, tidak ada opsi ambil di store
+- Order di store fisik: tersedia kedua opsi (ambil/kirim)
+- Untuk store mal: sangat disarankan memilih pengiriman ke alamat
+- Untuk estimasi waktu spesifik per ukuran, lihat: jonas_XX_production_time.txt
+
+================================================================================
+LAYANAN 3 — FRAME
+================================================================================
+
+--------------------------------------------------------------------------------
+ALUR PROSES — FRAME (PEMBELIAN DI STORE FISIK)
+--------------------------------------------------------------------------------
+Kondisi Normal (stok tersedia):
+1. Konsumen datang ke store
+2. Pilih frame yang diinginkan
+3. Bayar dan langsung bawa pulang
+
+Kondisi Stok Kosong (pemesanan jumlah banyak atau ukuran tertentu):
+1. Konsumen memesan di store
+2. Store menawarkan 2 opsi:
+   a) Tunggu stok tersedia, ambil di store
+   b) Dikirim ke alamat saat stok tersedia
+3. Konsumen memilih opsi yang diinginkan
+
+--------------------------------------------------------------------------------
+ALUR PROSES — FRAME (ORDER ONLINE)
+--------------------------------------------------------------------------------
+- Order via website atau Shopee: hanya tersedia opsi kirim ke alamat
+- Tidak ada opsi ambil di store untuk order online
+- Stok frame online bersumber dari store Banda (pusat)
+- Semua ukuran frame tersedia untuk order online
+
+================================================================================
+RINGKASAN METODE PENERIMAAN PER LAYANAN & CHANNEL
+================================================================================
+
+Layanan          | Store Fisik              | Website        | Shopee
+-----------------|--------------------------|----------------|------------------
+Studio (instan)  | Ambil di store           | —              | —
+Studio (non-ins) | Ambil/Kirim (pilihan)    | Kirim saja     | Tidak tersedia
+Printing (inst.) | Ambil di store           | Kirim saja     | Kirim saja
+Printing (n-ins) | Ambil/Kirim (pilihan)    | Kirim saja     | Kirim saja
+Frame (tersedia) | Langsung bawa pulang     | Kirim saja     | Kirim saja
+Frame (pesan)    | Ambil/Kirim (pilihan)    | Kirim saja     | Kirim saja
+
+================================================================================
+CATATAN PENTING UNTUK AI AGENT
+================================================================================
+1. ALUR PEMBAYARAN STUDIO NON-INSTAN ada 2 tahap:
+   - Pembayaran PERTAMA: saat create order / checkout (sebelum sesi foto)
+   - Pembayaran KEDUA (kondisional): hanya jika ada penambahan yang terjadi
+     SETELAH pembayaran pertama (misal tambah pose atau orang saat di studio)
+   Jangan sampaikan ke konsumen bahwa pembayaran dilakukan setelah preview —
+   itu hanya berlaku untuk pembayaran kedua yang kondisional.
+
+2. ESTIMASI WAKTU SELESAI:
+   - Walk-in   : diberikan saat order (sebelum sesi foto)
+   - Reservasi : diberikan setelah proses Preview selesai
+   Jika konsumen reservasi dan bertanya kapan selesai sebelum sesi foto,
+   jawab bahwa estimasi diberikan setelah memilih foto (preview).
+
+2. RESERVASI TERLAMBAT = KEMBALI KE ANTRIAN. Jika konsumen bertanya apakah
+   bisa datang terlambat dari jadwal reservasi, sampaikan dengan jelas bahwa
+   keterlambatan menyebabkan status kembali ke antrian walk-in.
+
+3. NEWBORN WAJIB RESERVASI minimal 2 hari sebelum hari H — tidak ada
+   pengecualian. Lihat juga: jonas_11_newborn_studio_products.txt
+
+4. STORE MAL tidak memiliki storage memadai. Jika konsumen order non-instan
+   di store mal, selalu sarankan opsi pengiriman ke alamat.
+
+5. PHOTO STUDIO TIDAK ADA di Shopee. Jika konsumen ingin reservasi studio
+   via online, arahkan ke website Jonas Photo, bukan marketplace.
+
+6. FILE HASIL EDIT dapat diunduh via Jonas Cloud setelah produksi selesai —
+   ini adalah tahap terakhir yang sering ditanyakan konsumen.
+
+7. ESTIMASI WAKTU PRODUKSI spesifik per produk belum didokumentasikan di
+   dokumen ini. Saat ini arahkan konsumen untuk bertanya langsung ke
+   contact center atau staff store. Dokumen akan diupdate saat tersedia.
+
+8. Untuk informasi store (lokasi, jam, kontak),
+   lihat dokumen: jonas_15_store_information.txt
+
+================================================================================
+AKHIR DOKUMEN 16 — ALUR PROSES ORDER & PENERIMAAN HASIL
+================================================================================

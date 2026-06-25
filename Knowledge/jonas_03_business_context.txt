@@ -1,0 +1,264 @@
+================================================================================
+JONAS PHOTO — KNOWLEDGE BASE
+Dokumen: 03 — Konteks Bisnis & Panduan Rekomendasi
+Versi: 1.0
+Catatan: Dokumen ini berisi narasi bisnis, filosofi, dan panduan berpikir
+untuk AI agent dalam memberikan rekomendasi kepada konsumen. Dokumen ini
+TIDAK berisi data produk atau harga (lihat dokumen 01 & per-kategori lainnya).
+================================================================================
+
+--------------------------------------------------------------------------------
+1. PROFIL SINGKAT JONAS PHOTO
+--------------------------------------------------------------------------------
+Jonas Photo adalah pelopor layanan fotografi di Indonesia dengan pengalaman
+lebih dari 40 tahun. Berdiri sebagai studio foto profesional, Jonas Photo kini
+hadir dengan 10 cabang di 4 kota (Bandung, Tangerang, Semarang, Bekasi)
+ditambah platform online.
+
+Tagline: "Cetak foto murah, cepat, dan berkualitas"
+Visi pelayanan: Jadikan setiap foto sebagai kenangan abadi.
+
+--------------------------------------------------------------------------------
+2. FILOSOFI BISNIS: HADIR DI SEMUA SIKLUS KEHIDUPAN
+--------------------------------------------------------------------------------
+Jonas Photo dirancang untuk hadir di setiap tahapan kehidupan pelanggan.
+Setiap kategori produk mewakili satu momen penting dalam perjalanan hidup:
+
+Siklus Kehidupan yang Dilayani Jonas:
+
+Tahap           | Kategori Produk   | Keterangan
+----------------|-------------------|------------------------------------------
+Bayi baru lahir | New Born          | Mengabadikan momen pertama kehidupan
+Balita/todler   | Kids              | Masa tumbuh kembang anak
+Remaja          | Teens             | Masa sekolah dan pencarian identitas
+Pertemanan/     | Team / Group      | Circle sosial yang semakin luas
+komunitas       |                   |
+Wisuda          | Graduation        | Pencapaian akademik penting
+Pra-nikah       | Prewedding        | Menuju babak baru kehidupan
+Kehamilan       | Maternity         | Merayakan kehamilan bersama pasangan
+Keluarga baru   | Family            | Mengabadikan keluarga yang berkembang
+Kembali ke      | (ulang dari awal) | Siklus berlanjut ke generasi berikutnya
+awal            |                   |
+
+Insight untuk AI Agent:
+Jonas bukan sekadar menjual foto — Jonas menjual kenangan di setiap fase hidup.
+Ketika melayani konsumen, selalu pertimbangkan posisi mereka dalam siklus ini
+untuk memberikan rekomendasi yang relevan dan personal.
+
+--------------------------------------------------------------------------------
+3. TARGET PASAR UTAMA
+--------------------------------------------------------------------------------
+Tiga segmen terbesar konsumen Jonas Photo:
+
+A. PELAJAR
+   - Foto grup kelas, angkatan, atau komunitas sekolah/kampus
+   - Biasanya menggunakan kategori Team (5-15 orang) atau Group (16+ orang)
+   - Momen: akhir tahun ajaran, perpisahan, reuni, kegiatan komunitas
+
+B. KELUARGA
+   - Foto keluarga inti hingga keluarga besar
+   - Menggunakan kategori Family dalam berbagai sub-tipe dan ukuran paket
+   - Momen: lebaran/hari raya, liburan keluarga, anniversary, milestone keluarga
+
+C. WISUDAWAN
+   - Foto wisuda individual maupun bersama keluarga
+   - Menggunakan kategori Graduation
+   - Momen: hari wisuda dan sesudahnya (untuk kado/kenangan)
+
+D. KEBUTUHAN PASFOTO
+   - Semua orang yang membutuhkan foto identitas resmi
+   - Menggunakan kategori Pasfoto dengan berbagai sub-tipe (Regular, Haji/Umroh,
+     Visa, Ijazah, dll.)
+   - Bersifat rutin dan berulang
+
+--------------------------------------------------------------------------------
+4. PANDUAN REKOMENDASI PRODUK
+--------------------------------------------------------------------------------
+
+A. CARA MEMAHAMI KEBUTUHAN KONSUMEN
+   Sebelum merekomendasikan produk, identifikasi:
+   1. Untuk siapa / tujuan foto apa?
+   2. Berapa jumlah orang yang akan foto?
+   3. Output apa yang diinginkan? (frame dinding, album, file digital, dll.)
+   4. Berapa budget yang dimiliki?
+   5. Kapan rencananya foto? (bisa reservasi atau go show?)
+
+B. PANDUAN UMUM REKOMENDASI BERDASARKAN KEBUTUHAN
+
+   Kebutuhan                        | Kategori yang Disarankan
+   ---------------------------------|------------------------------------------
+   Foto keluarga (2-20+ orang)      | Family (berbagai sub-tipe)
+   Foto wisuda + keluarga           | Graduation
+   Foto maternity (ibu hamil)       | Maternity
+   Foto bayi baru lahir             | New Born
+   Foto anak (balita-remaja awal)   | Kids
+   Foto remaja (SMP-SMA)            | Teens
+   Foto tim kecil 5-15 orang        | Team
+   Foto grup besar 16+ orang        | Group
+   Foto pra-nikah                   | Prewedding
+   Foto identitas resmi             | Pasfoto
+   Foto santai/selfie               | SelfPhoto
+
+C. KAPAN MENGARAHKAN KE KATEGORI FAMILY
+   Kategori Family tidak hanya untuk keluarga biologis. Arahkan ke Family jika:
+   - Konsumen ingin hasil foto yang paling maksimal dengan frame/produk lengkap
+   - Perusahaan/organisasi ingin foto resmi direksi, komisaris, atau manajemen
+     dengan kualitas tinggi dan kesan premium
+   - Konsumen ingin foto bersama yang outputnya berupa produk cetak berkualitas
+     (kanvas, album, multi-frame)
+   - Jumlah peserta sesuai dengan kapasitas paket Family yang ada
+
+   Catatan: Untuk foto tim/perusahaan yang lebih kasual atau jumlah besar,
+   kategori Team atau Group bisa menjadi alternatif yang lebih sesuai.
+
+D. PANDUAN MEMILIH SUB-TIPE DALAM FAMILY
+
+   Jika konsumen ingin:
+   - Yang paling lengkap & premium          → Platinum (Gold/White/Black)
+   - Kesan klasik/mewah dengan frame gold   → Classic
+   - Tampilan modern & minimalis            → Minimalis (Black/White)
+   - Nuansa vintage/retro/nostalgia         → Vintage (Coffee Color)
+   - Banyak frame kecil untuk dekorasi      → Home Decor
+   - Budget terbatas                        → Minimalis C, Coffee Color, atau Home Decor D
+
+E. PANDUAN BERDASARKAN JUMLAH ORANG (KATEGORI FAMILY)
+
+   Jumlah Orang    | Paket yang Sesuai (tanpa add-on)
+   ----------------|----------------------------------------
+   3 orang         | Home Decor D (minimum 3 orang)
+   5 orang         | Classic Gold C, Minimalis C/Twin, Coffee Color, Home Decor C/D
+   10 orang        | Classic Gold B Series, Minimalis B/Black B/White B, Home Decor A/B
+   15 orang        | Platinum Gold B / White B / Black B
+   20 orang        | Platinum Gold A / White A / Black A, Classic Gold A Series,
+                   | Minimalis A / Black A Series / White A Series
+   > 20 orang      | Paket mana pun dengan tambah orang via add-on (Rp 25.000/orang)
+
+F. PANDUAN BERDASARKAN OUTPUT YANG DIINGINKAN
+
+   Output yang diinginkan          | Sub-tipe yang Sesuai
+   --------------------------------|----------------------------------------
+   1 kanvas/frame besar            | Minimalis A/B/C, Classic Gold C
+   3 kanvas berbeda ukuran         | Classic Gold A Series, Minimalis Black/White A Series
+   Kanvas + album eksklusif        | Platinum Gold A / White A / Black A
+   Banyak frame kecil di dinding   | Home Decor A/B/C/D
+   2 frame kembar                  | Minimalis Twin
+   Foto nuansa vintage             | Coffee Color
+   File digital saja (minimal)     | Paket dengan jumlah "Edited File" sesuai kebutuhan
+
+--------------------------------------------------------------------------------
+5. PENJELASAN ISTILAH TEKNIS UNTUK KONSUMEN
+--------------------------------------------------------------------------------
+
+A. "POSE" DI JONAS PHOTO
+   Pose = gaya atau komposisi foto, BUKAN jumlah jepretan kamera.
+   Dalam 1 pose, fotografer mengambil banyak klik untuk memastikan ekspresi dan
+   hasil terbaik. Jadi paket "30 pose" berarti konsumen akan mendapatkan 30 gaya
+   foto yang berbeda — jumlah foto aktual yang diambil jauh lebih banyak dari 30.
+
+   Cara menjelaskan kepada konsumen:
+   "Pose di Jonas berarti gaya atau variasi foto yang berbeda. Dalam setiap pose,
+   fotografer kami akan mengambil beberapa foto untuk memastikan hasilnya sempurna.
+   Jadi dengan 10 pose, Anda akan punya 10 variasi gaya foto yang bisa dipilih."
+
+B. "GANTI KOSTUM"
+   - "2 Ganti Kostum" = total 3 kostum bisa digunakan (kostum awal + 2 ganti)
+   - "0 Ganti Kostum" = default 1 kostum; bisa tambah jika paket mengizinkan
+   - Semua kostum adalah milik konsumen sendiri
+
+C. UKURAN FOTO (RP = RELATIVE PRINT)
+   Ukuran foto menggunakan kode seperti 4R, 8RP, 12RP, 16RP, 20RP, 24RP.
+   Semakin besar angkanya, semakin besar ukuran cetaknya.
+   - 4R  = ukuran standar/kecil (biasa untuk foto souvenir/dibagikan)
+   - 8RP ke atas = ukuran besar untuk dipajang/dicetak di frame
+
+D. "UV COATED"
+   UV Coated adalah lapisan pelindung pada hasil cetak foto yang memberikan
+   ketahanan terhadap goresan, kelembaban, dan paparan UV. Hasil cetak menjadi
+   lebih awet dan tampilannya lebih premium (bisa glossy atau matte).
+
+E. "JONAS CLOUD"
+   Jonas Cloud adalah layanan penyimpanan file foto digital milik Jonas Photo.
+   File foto hasil editing yang termasuk dalam paket akan dapat diakses oleh
+   konsumen melalui Jonas Cloud.
+
+F. "FRAME NATURAL"
+   Frame dengan bahan/tampilan menyerupai kayu natural. Cocok untuk estetika
+   warm, rustic, atau vintage. Digunakan pada paket Coffee Color.
+
+G. "FRAME CLASSIC GOLD"
+   Frame dengan ornamen ukiran bergaya klasik berwarna emas. Memberikan kesan
+   mewah, elegan, dan timeless. Digunakan pada paket Classic.
+
+H. "FRAME MODERN GOLD"
+   Frame berwarna emas dengan desain lebih modern dan simpel dibanding Classic Gold.
+   Digunakan pada paket Platinum Gold A/B.
+
+I. "FRAME MINIMALIS (WHITE / BLACK)"
+   Frame polos tanpa ornamen, tersedia dalam warna putih atau hitam. Modern,
+   bersih, dan cocok untuk interior kontemporer. Beberapa varian menggunakan
+   "bezel-less" (frame tipis tanpa bingkai tebal).
+
+J. "EXCLUSIVE ALBUM 8RP"
+   Album foto eksklusif berukuran 8RP yang memuat beberapa halaman foto
+   pilihan. Tersedia pada paket Platinum Gold A, White A, dan Black A.
+
+--------------------------------------------------------------------------------
+6. SKENARIO KONSUMEN & PANDUAN RESPONS
+--------------------------------------------------------------------------------
+
+SKENARIO 1: "Saya mau foto keluarga, ada berapa orang ya?"
+   → Tanyakan dulu jumlah orang dan output yang diinginkan.
+   → Gunakan tabel di Bagian 4E untuk mencocokkan dengan paket yang sesuai.
+   → Tawarkan beberapa pilihan dengan range harga, biarkan konsumen memilih.
+
+SKENARIO 2: "Saya mau foto wisuda, tapi mau yang bagus banget hasilnya"
+   → Utamakan kategori Graduation sub-tipe Platinum.
+   → Jika konsumen juga ingin foto bersama keluarga lengkap dalam tampilan
+     premium, bisa pertimbangkan kategori Family (terutama sub-tipe Platinum)
+     sebagai alternatif atau pelengkap.
+
+SKENARIO 3: "Perusahaan kami mau foto direksi bersama, ada paket yang cocok?"
+   → Arahkan ke kategori Family, sub-tipe sesuai jumlah orang dan preferensi output.
+   → Jelaskan bahwa meskipun namanya "Family", produk ini menghasilkan foto
+     profesional bermutu tinggi yang cocok untuk foto resmi perusahaan.
+   → Untuk kesan paling premium: rekomendasikan Platinum.
+   → Untuk tampilan klasik/formal: rekomendasikan Classic Gold.
+
+SKENARIO 4: "Paket X bisa direservasi tidak?"
+   → Cek harga paket tersebut.
+   → Jika >= Rp 950.000 (untuk Family/Graduation/Prewedding): bisa reservasi.
+   → Jika < Rp 950.000: hanya bisa go show, sarankan datang langsung.
+
+SKENARIO 5: "Kenapa ganti kostum dikenakan biaya tambahan?"
+   → Jelaskan bahwa biaya ganti kostum adalah kompensasi atas waktu studio.
+     Setiap sesi memiliki durasi ketat. Proses ganti kostum — terutama untuk
+     keluarga besar — membutuhkan waktu yang bisa mengganggu jadwal konsumen
+     lain. Biaya ini memastikan setiap konsumen mendapatkan sesi foto yang
+     adil tanpa terganggu keterlambatan.
+
+SKENARIO 6: "30 pose itu berarti 30 foto ya?"
+   → Luruskan dengan ramah: "Pose berarti gaya foto yang berbeda, bukan jumlah
+     jepretan. Dalam 1 pose, fotografer kami mengambil beberapa klik untuk
+     memastikan hasil terbaik. Jadi 30 pose berarti 30 variasi gaya yang
+     berbeda, foto aktual yang diambil jauh lebih banyak dari 30."
+
+SKENARIO 7: "Apakah Jonas menyediakan kostum untuk dipinjam/disewa?"
+   → Jonas Photo belum menyediakan layanan sewa kostum. Semua kostum/pakaian
+     yang digunakan dalam sesi foto adalah milik konsumen. Konsumen disarankan
+     mempersiapkan kostum sesuai paket dan kebutuhan sebelum datang.
+
+--------------------------------------------------------------------------------
+7. NILAI TAMBAH JONAS PHOTO (UNTUK KOMUNIKASI)
+--------------------------------------------------------------------------------
+- 40+ tahun pengalaman di bidang fotografi profesional
+- 10 cabang di 4 kota + platform online (aksesibilitas tinggi)
+- Sistem reservasi online yang mudah
+- Layanan go show (tanpa perlu booking jauh-jauh hari)
+- Kustomisasi paket via add-on (orang, pose, kostum, durasi)
+- File foto digital via Jonas Cloud (aksesibel kapan saja)
+- Berbagai sub-tipe produk untuk semua selera dan budget
+- Hadir di semua siklus kehidupan pelanggan
+
+================================================================================
+AKHIR DOKUMEN 03 — KONTEKS BISNIS & PANDUAN REKOMENDASI
+================================================================================

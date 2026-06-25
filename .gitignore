@@ -1,0 +1,20 @@
+# Secrets — never commit
+.env
+auth_info/
+
+# Database + local state
+otto.db
+otto.db-shm
+otto.db-wal
+otto-data.json
+otto-data.json.migrated
+
+# Dependencies (reinstalled via npm install)
+node_modules/
+
+# Binaries
+ngrok.exe
+
+# OS noise
+.DS_Store
+Thumbs.db

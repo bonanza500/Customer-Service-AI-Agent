@@ -1,0 +1,402 @@
+================================================================================
+JONAS PHOTO — KNOWLEDGE BASE
+Dokumen: 15 — Informasi Store
+Versi: 1.0
+Catatan: Dokumen ini berisi data per store. Jika ada perubahan store (jam,
+kontak, layanan), update hanya dokumen ini.
+================================================================================
+
+--------------------------------------------------------------------------------
+TENTANG JARINGAN STORE JONAS PHOTO
+--------------------------------------------------------------------------------
+Jonas Photo memiliki 11 store fisik yang tersebar di beberapa kota, ditambah
+2 channel online (website dan marketplace) serta 1 contact center.
+
+Kota/wilayah yang memiliki store fisik:
+- Bandung       : 6 store (Banda, Buahbatu, Ciwalk, Feslink, Ujung Berung, KBP)
+- Tangerang     : 1 store (Alam Sutera)
+- Bekasi        : 1 store (Grand Metropolitan)
+- Semarang      : 1 store (Muria)
+- Kab. Sumedang : 1 store (Jatinangor)
+- Cimahi        : 1 store (Gatot Subroto)
+
+CONTACT CENTER:
+- Nomor WA / Telepon : 62 812-2285-5184 | (022) 420 1010
+- Jam Operasional    : Weekday & Weekend 08.00–19.00
+- Fungsi             : Melayani semua pertanyaan untuk semua store.
+                       Jika pertanyaan tidak terselesaikan di contact center,
+                       akan didistribusikan ke store terkait.
+
+CATATAN UMUM UNTUK SEMUA STORE:
+- Semua store memiliki layanan Photo Studio, Printing, dan Frame
+- Printing instan hanya tersedia untuk ukuran hingga 8RP
+- Printing ukuran 12R ke atas dikerjakan di central production (non-instan)
+- Untuk estimasi waktu pengerjaan, lihat dokumen: jonas_16_order_process.txt
+- Nomor telepon selain WA tersalur ke contact center terlebih dahulu
+
+================================================================================
+DATA PER STORE
+================================================================================
+
+--------------------------------------------------------------------------------
+STORE: Jonas Banda
+--------------------------------------------------------------------------------
+Lokasi      : Jl. Banda No.38, Citarum, Kec. Bandung Wetan, Kota Bandung,
+              Jawa Barat 40115
+Kota        : Bandung
+Google Maps : https://share.google/RS1IyVkshAWwcZW6v
+WA          : 62 811-2223-0239
+Telepon     : — (hanya WA, telepon tersalur ke contact center)
+
+Jam Operasional:
+- Weekday : 08.00–21.00
+- Weekend : 08.00–21.00
+- Jam studio sama dengan jam operasional (tidak ada pembatasan khusus)
+
+Layanan:
+- Printing : Tersedia | Instan hingga 8RP, lebih besar non-instan
+             (central production, bisa ambil di store atau kirim ke alamat)
+- Frame    : Tersedia | SEMUA UKURAN tersedia (store pusat/central)
+             Stok frame store lain dan marketplace/website bersumber dari Banda
+- Photo Studio : Tersedia | Semua kategori sesuai jam operasional
+
+Kapasitas Studio Terbesar : 300 orang
+Keterangan Kapasitas      : Bisa menampung lebih banyak dengan pengaturan dari
+                            fotografer atau dibagi sesi pemotretan
+
+--------------------------------------------------------------------------------
+STORE: Jonas Buahbatu
+--------------------------------------------------------------------------------
+Lokasi      : Jl. Terusan Buah Batu No.62, Batununggal, Kec. Bandung Kidul,
+              Kota Bandung, Jawa Barat 40266
+Kota        : Bandung
+Google Maps : https://share.google/BL5RJQGVzhPXuMCBC
+WA          : 62 811-2005-6457
+Telepon     : — (hanya WA, telepon tersalur ke contact center)
+
+Jam Operasional:
+- Weekday : 09.00–21.00
+- Weekend : 09.00–21.00
+- Jam studio sama dengan jam operasional (tidak ada pembatasan khusus)
+
+Layanan:
+- Printing     : Tersedia | Instan hingga 8RP, lebih besar non-instan
+- Frame        : Tersedia | Hingga ukuran 12RP
+- Photo Studio : Tersedia | Semua kategori sesuai jam operasional
+
+Kapasitas Studio Terbesar : 100 orang
+Keterangan Kapasitas      : Bisa menampung lebih banyak dengan pengaturan dari
+                            fotografer atau dibagi sesi pemotretan
+
+--------------------------------------------------------------------------------
+STORE: Jonas Ciwalk
+--------------------------------------------------------------------------------
+Lokasi      : Mall Cihampelas Walk — Young Street, Bandung
+Kota        : Bandung
+Google Maps : https://share.google/YXbHfK8GWG3T4p5FB
+WA          : 62 811-2005-6458
+Telepon     : — (hanya WA, telepon tersalur ke contact center)
+
+Jam Operasional:
+- Weekday : 10.00–22.00
+- Weekend : 10.00–22.00
+
+Jam Studio:
+- Pasfoto & Selfphoto : sesuai jam operasional (10.00–22.00)
+- Kategori studio lain: 11.00–19.00
+
+Layanan:
+- Printing     : Tersedia | Instan hingga 8RP, lebih besar non-instan
+- Frame        : Tersedia | Hingga ukuran 12RP
+- Photo Studio : Tersedia | Dengan pembatasan jam studio (lihat di atas)
+
+Kapasitas Studio Terbesar : 30 orang
+Keterangan Kapasitas      : Bisa menampung lebih banyak dengan pengaturan dari
+                            fotografer atau dibagi sesi pemotretan
+
+--------------------------------------------------------------------------------
+STORE: Jonas Feslink (Festival Citylink)
+--------------------------------------------------------------------------------
+Lokasi      : Mall Festival Citylink — Lantai 1-A, Bandung
+Kota        : Bandung
+Google Maps : https://share.google/FHxMKOsMntqhGoibF
+WA          : 62 811-2005-6459
+Telepon     : — (hanya WA, telepon tersalur ke contact center)
+
+Jam Operasional:
+- Weekday : 10.00–22.00
+- Weekend : 10.00–22.00
+
+Jam Studio:
+- Pasfoto & Selfphoto : sesuai jam operasional (10.00–22.00)
+- Kategori studio lain: 11.00–19.00
+
+Layanan:
+- Printing     : Tersedia | Instan hingga 8RP, lebih besar non-instan
+- Frame        : Tersedia | Hingga ukuran 12RP
+- Photo Studio : Tersedia | Dengan pembatasan jam studio (lihat di atas)
+
+Kapasitas Studio Terbesar : 30 orang
+Keterangan Kapasitas      : Bisa menampung lebih banyak dengan pengaturan dari
+                            fotografer atau dibagi sesi pemotretan
+
+--------------------------------------------------------------------------------
+STORE: Jonas Ujung Berung
+--------------------------------------------------------------------------------
+Lokasi      : Jl. Raya Cipadung No.47, Cipadung Wetan, Kec. Panyileukan,
+              Kota Bandung, Jawa Barat 40614
+Kota        : Bandung
+Google Maps : https://share.google/ey4Mhnit4brChtvDS
+WA          : 62 811-2190-5820
+Telepon     : — (hanya WA, telepon tersalur ke contact center)
+
+Jam Operasional:
+- Weekday : 09.00–20.00
+- Weekend : 09.00–20.00
+
+Jam Studio:
+- Pasfoto       : sesuai jam operasional (09.00–20.00)
+- Selfphoto     : TIDAK TERSEDIA di store ini
+- Kategori lain : 11.00–19.00
+
+Layanan:
+- Printing     : Tersedia | Instan hingga 8RP, lebih besar non-instan
+- Frame        : Tersedia | Hingga ukuran 12RP
+- Photo Studio : Tersedia | Selfphoto tidak tersedia, kategori lain dengan
+                 pembatasan jam studio (lihat di atas)
+
+Kapasitas Studio Terbesar : 100 orang
+Keterangan Kapasitas      : Bisa menampung lebih banyak dengan pengaturan dari
+                            fotografer atau dibagi sesi pemotretan
+
+--------------------------------------------------------------------------------
+STORE: Jonas KBP (Kota Baru Parahyangan)
+--------------------------------------------------------------------------------
+Lokasi      : Parahyangan St No.6, Cipeundeuy, Padalarang,
+              Kabupaten Bandung Barat
+Kota        : Padalarang (Kabupaten Bandung Barat)
+              [Tercatat sebagai area Bandung untuk kemudahan pencarian]
+Google Maps : https://share.google/t90glM67dF8cNJ0iB
+WA          : 62 811-2005-6462
+Telepon     : — (hanya WA, telepon tersalur ke contact center)
+
+Jam Operasional:
+- Weekday : 09.00–20.00
+- Weekend : 09.00–21.00
+- Jam studio sama dengan jam operasional (tidak ada pembatasan khusus)
+
+Layanan:
+- Printing     : Tersedia | Instan hingga 8RP, lebih besar non-instan
+- Frame        : Tersedia | Hingga ukuran 12RP
+- Photo Studio : Tersedia | Semua kategori sesuai jam operasional
+
+Kapasitas Studio Terbesar : 60 orang
+Keterangan Kapasitas      : Bisa menampung lebih banyak dengan pengaturan dari
+                            fotografer atau dibagi sesi pemotretan
+
+--------------------------------------------------------------------------------
+STORE: Jonas Alam Sutera
+--------------------------------------------------------------------------------
+Lokasi      : Mall @ Alam Sutera — Ground Floor, East Side, Tangerang
+Kota        : Tangerang
+Google Maps : https://share.google/HxPVsA7rgUZryFCmR
+WA          : 62 811-2005-6463
+Telepon     : — (hanya WA, telepon tersalur ke contact center)
+
+Jam Operasional:
+- Weekday : 10.00–22.00
+- Weekend : 10.00–22.00
+
+Jam Studio:
+- Pasfoto & Selfphoto : sesuai jam operasional (10.00–22.00)
+- Kategori studio lain: 11.00–19.00
+
+Layanan:
+- Printing     : Tersedia | Instan hingga 8RP, lebih besar non-instan
+- Frame        : Tersedia | Hingga ukuran 12RP
+- Photo Studio : Tersedia | Dengan pembatasan jam studio (lihat di atas)
+
+Kapasitas Studio Terbesar : 30 orang
+Keterangan Kapasitas      : Bisa menampung lebih banyak dengan pengaturan dari
+                            fotografer atau dibagi sesi pemotretan
+
+Catatan Harga : Paket SelfPhoto di store ini: Rp 150.000
+                (berbeda dari harga reguler Rp 100.000)
+
+--------------------------------------------------------------------------------
+STORE: Jonas Grand Metropolitan
+--------------------------------------------------------------------------------
+Lokasi      : Mall Grand Metropolitan — Ground Floor, Bekasi
+Kota        : Bekasi
+Google Maps : https://share.google/9m6B5qMVYgMrIt1vB
+WA          : 62 811-2005-9538
+Telepon     : — (hanya WA, telepon tersalur ke contact center)
+
+Jam Operasional:
+- Weekday : 10.00–22.00
+- Weekend : 10.00–22.00
+
+Jam Studio:
+- Pasfoto & Selfphoto : sesuai jam operasional (10.00–22.00)
+- Kategori studio lain: 11.00–19.00
+
+Layanan:
+- Printing     : Tersedia | Instan hingga 8RP, lebih besar non-instan
+- Frame        : Tersedia | Hingga ukuran 12RP
+- Photo Studio : Tersedia | Dengan pembatasan jam studio (lihat di atas)
+
+Kapasitas Studio Terbesar : 30 orang
+Keterangan Kapasitas      : Bisa menampung lebih banyak dengan pengaturan dari
+                            fotografer atau dibagi sesi pemotretan
+
+Catatan Harga : Paket SelfPhoto di store ini: Rp 150.000
+                (berbeda dari harga reguler Rp 100.000)
+
+--------------------------------------------------------------------------------
+STORE: Jonas Semarang
+--------------------------------------------------------------------------------
+Lokasi      : Jl. Muria No.2, Lempongsari, Kec. Gajahmungkur, Kota Semarang
+Kota        : Semarang
+Google Maps : https://share.google/gSUuhvwcvXzfAxp9K
+WA          : 62 811-2005-6464
+Telepon     : — (hanya WA, telepon tersalur ke contact center)
+
+Jam Operasional:
+- Weekday : 09.00–20.00
+- Weekend : 09.00–21.00
+- Jam studio sama dengan jam operasional (tidak ada pembatasan khusus)
+
+Layanan:
+- Printing     : Tersedia | Instan hingga 8RP, lebih besar non-instan
+- Frame        : Tersedia | Hingga ukuran 12RP
+- Photo Studio : Tersedia | Semua kategori sesuai jam operasional
+
+Kapasitas Studio Terbesar : 60 orang
+Keterangan Kapasitas      : Bisa menampung lebih banyak dengan pengaturan dari
+                            fotografer atau dibagi sesi pemotretan
+
+--------------------------------------------------------------------------------
+STORE: Jonas Jatinangor
+--------------------------------------------------------------------------------
+Lokasi      : Jl. Raya Jatinangor No.37, Cibeusi, Kec. Jatinangor,
+              Kabupaten Sumedang
+Kota        : Jatinangor (Kabupaten Sumedang)
+Google Maps : https://share.google/dWbOGdL6gHm7Xvln9
+WA          : 62 811-2005-6460
+Telepon     : — (hanya WA, telepon tersalur ke contact center)
+
+Jam Operasional:
+- Weekday : 09.00–19.00
+- Weekend : 09.00–20.00
+
+Jam Studio:
+- Pasfoto & Selfphoto : sesuai jam operasional
+- Kategori studio lain: 11.00–19.00
+
+Layanan:
+- Printing     : Tersedia | Instan hingga 8RP, lebih besar non-instan
+- Frame        : Tersedia | Hingga ukuran 12RP
+- Photo Studio : Tersedia | Dengan pembatasan jam studio (lihat di atas)
+
+Kapasitas Studio Terbesar : 100 orang
+Keterangan Kapasitas      : Bisa menampung lebih banyak dengan pengaturan dari
+                            fotografer atau dibagi sesi pemotretan
+
+--------------------------------------------------------------------------------
+STORE: Jonas Cimahi
+--------------------------------------------------------------------------------
+Lokasi      : Jl. Gatot Subroto No.11, Karangmekar, Kec. Cimahi Tengah,
+              Kota Cimahi
+Kota        : Cimahi
+Google Maps : https://share.google/7nzjudgLzB9QbteNL
+WA          : 62 811-2005-6461
+Telepon     : — (hanya WA, telepon tersalur ke contact center)
+
+Jam Operasional:
+- Weekday : 09.00–20.00
+- Weekend : 09.00–20.00
+
+Jam Studio:
+- Pasfoto & Selfphoto : sesuai jam operasional (09.00–20.00)
+- Kategori studio lain: 11.00–19.00
+
+Layanan:
+- Printing     : Tersedia | Instan hingga 8RP, lebih besar non-instan
+- Frame        : Tersedia | Hingga ukuran 12RP
+- Photo Studio : Tersedia | Dengan pembatasan jam studio (lihat di atas)
+
+Kapasitas Studio Terbesar : 40 orang
+Keterangan Kapasitas      : Bisa menampung lebih banyak dengan pengaturan dari
+                            fotografer atau dibagi sesi pemotretan
+
+================================================================================
+CHANNEL ONLINE
+================================================================================
+
+--------------------------------------------------------------------------------
+CHANNEL: Website Jonas Photo
+--------------------------------------------------------------------------------
+URL         : https://jonasphoto.co.id
+WA          : 62 812-2285-5184
+
+Layanan:
+- Printing : Tersedia | Semua ukuran (non-instan, dikerjakan central production)
+- Frame    : Tersedia | Semua ukuran (stok bersumber dari store Banda)
+- Photo Studio : Tersedia (reservasi online)
+
+Pengiriman : Semua order dikirim ke alamat (tidak ada opsi ambil di store
+             untuk channel ini)
+
+--------------------------------------------------------------------------------
+CHANNEL: Jonas @ Shopee
+--------------------------------------------------------------------------------
+URL         : https://shopee.co.id/jonas.id
+WA          : 62 812-2285-5184
+
+Layanan:
+- Printing : Tersedia | Semua ukuran (non-instan, dikerjakan central production)
+- Frame    : Tersedia | Semua ukuran (stok bersumber dari store Banda)
+- Photo Studio : Tidak tersedia via marketplace
+
+Pengiriman : Semua order dikirim ke alamat (tidak ada opsi ambil di store)
+
+================================================================================
+CATATAN PENTING UNTUK AI AGENT
+================================================================================
+1. CONTACT CENTER adalah pintu pertama untuk semua pertanyaan semua store.
+   Nomor: 62 812-2285-5184 | (022) 420 1010 | Jam: 08.00–19.00 setiap hari.
+
+2. JAM STUDIO berbeda dengan jam operasional di beberapa store:
+   - Store standalone (Banda, Buahbatu, Buahbatu, Semarang, KBP):
+     jam studio = jam operasional penuh
+   - Store mal dan beberapa store lain: kategori studio selain pasfoto dan
+     selfphoto hanya tersedia 11.00–19.00
+   - Pastikan menyebut jam yang tepat sesuai kategori yang ditanyakan
+
+3. SELFPHOTO TIDAK TERSEDIA di store Ujung Berung.
+
+4. HARGA SELFPHOTO berbeda di store Bekasi (Grand Metropolitan) dan
+   Tangerang (Alam Sutera): Rp 150.000 (reguler: Rp 100.000).
+
+5. FRAME: Store Banda dan channel online (website + Shopee) menyediakan
+   semua ukuran frame. Store lain hanya hingga ukuran 12RP.
+
+6. PRINTING NON-INSTAN (ukuran 12R ke atas) dikerjakan di central production
+   untuk semua store. Untuk estimasi waktu, lihat: jonas_16_order_process.txt
+
+7. STORE MALL tidak memiliki storage memadai — sangat disarankan konsumen
+   memilih opsi pengiriman ke alamat untuk order non-instan.
+
+8. KBP secara administratif berada di Padalarang, Kabupaten Bandung Barat —
+   bukan Kota Bandung. Jika konsumen mencari store di Bandung kota,
+   KBP bukan pilihan yang tepat secara geografis.
+
+9. PHOTO STUDIO tidak tersedia di channel marketplace (Shopee).
+   Reservasi studio hanya bisa dilakukan di store fisik atau website.
+
+10. Untuk alur proses order (studio, printing, frame), metode penerimaan
+    hasil, dan estimasi waktu, lihat: jonas_16_order_process.txt
+
+================================================================================
+AKHIR DOKUMEN 15 — INFORMASI STORE
+================================================================================
